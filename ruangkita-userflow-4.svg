@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 2206" width="1290" height="2206" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="1290" height="2206" fill="#ffffff"/>
+<path d="M485.0,166.0 L485.0,215.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,291.0 L485.0,340.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,416.0 L485.0,465.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,541.0 L485.0,590.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M360.0,628.0 L290.0,628.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M165.0,666.0 L165.0,1253.0 L360.0,1253.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,666.0 L485.0,715.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,791.0 L485.0,840.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,916.0 L485.0,965.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,1041.0 L485.0,1090.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,1166.0 L485.0,1215.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M610.0,1253.0 L680.0,1253.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M805.0,1291.0 L805.0,1340.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M805.0,1416.0 L805.0,1465.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M805.0,1541.0 L805.0,1628.0 L610.0,1628.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,1291.0 L485.0,1590.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,1666.0 L485.0,1715.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,1791.0 L485.0,1840.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,1916.0 L485.0,1965.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M485.0,2041.0 L485.0,2090.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M610.0,1003.0 L680.0,1003.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M930.0,1003.0 L1000.0,1003.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M610.0,1128.0 L680.0,1128.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M930.0,1128.0 L1000.0,1128.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M610.0,1753.0 L680.0,1753.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M930.0,1753.0 L1000.0,1753.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M610.0,2003.0 L680.0,2003.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M930.0,1378.0 L1000.0,1378.0" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="360.0" y="90.0" width="250.0" height="76.0" rx="38.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1.6"/>
+<text x="485.0" y="132.9" font-size="14" text-anchor="middle" fill="#111111">Mulai: Sudah masuk sebagai admin</text>
+<rect x="360.0" y="215.0" width="250.0" height="76.0" rx="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+<text x="485.0" y="257.9" font-size="14" text-anchor="middle" fill="#111111">A-01 Dashboard Admin</text>
+<rect x="360.0" y="340.0" width="250.0" height="76.0" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+<text x="485.0" y="374.4" font-size="14" text-anchor="middle" fill="#111111">Pilih Kelola Ruangan / Jadwal /</text>
+<text x="485.0" y="391.4" font-size="14" text-anchor="middle" fill="#111111">Fasilitas</text>
+<rect x="360.0" y="465.0" width="250.0" height="76.0" rx="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+<text x="485.0" y="507.9" font-size="14" text-anchor="middle" fill="#111111">A-05 Daftar Data</text>
+<polygon points="485.0,590.0 610.0,628.0 485.0,666.0 360.0,628.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="485.0" y="632.9" font-size="14" text-anchor="middle" fill="#111111">Aksi?</text>
+<rect x="40.0" y="590.0" width="250.0" height="76.0" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+<text x="165.0" y="632.9" font-size="14" text-anchor="middle" fill="#111111">Tekan Nonaktifkan, konfirmasi</text>
+<rect x="360.0" y="715.0" width="250.0" height="76.0" rx="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+<text x="485.0" y="757.9" font-size="14" text-anchor="middle" fill="#111111">A-06 Tambah/Ubah Data</text>
+<rect x="360.0" y="840.0" width="250.0" height="76.0" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+<text x="485.0" y="882.9" font-size="14" text-anchor="middle" fill="#111111">Isi data, tekan Simpan</text>
+<polygon points="485.0,965.0 610.0,1003.0 485.0,1041.0 360.0,1003.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="485.0" y="1007.9" font-size="14" text-anchor="middle" fill="#111111">Valid dan lengkap?</text>
+<polygon points="485.0,1090.0 610.0,1128.0 485.0,1166.0 360.0,1128.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="485.0" y="1124.4" font-size="14" text-anchor="middle" fill="#111111">Data jadwal bentrok</text>
+<text x="485.0" y="1141.4" font-size="14" text-anchor="middle" fill="#111111">dengan jadwal tetap?</text>
+<polygon points="485.0,1215.0 610.0,1253.0 485.0,1291.0 360.0,1253.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="485.0" y="1249.4" font-size="14" text-anchor="middle" fill="#111111">Berdampak pada</text>
+<text x="485.0" y="1266.4" font-size="14" text-anchor="middle" fill="#111111">pengajuan aktif?</text>
+<rect x="680.0" y="1215.0" width="250.0" height="76.0" rx="0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.6"/>
+<text x="805.0" y="1249.4" font-size="14" text-anchor="middle" fill="#111111">Tampilkan daftar pengajuan</text>
+<text x="805.0" y="1266.4" font-size="14" text-anchor="middle" fill="#111111">terdampak</text>
+<polygon points="805.0,1340.0 930.0,1378.0 805.0,1416.0 680.0,1378.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="805.0" y="1382.9" font-size="14" text-anchor="middle" fill="#111111">Admin lanjutkan?</text>
+<rect x="680.0" y="1465.0" width="250.0" height="76.0" rx="0" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+<text x="805.0" y="1490.9" font-size="14" text-anchor="middle" fill="#111111">Isi alasan. Disetujui jadi</text>
+<text x="805.0" y="1507.9" font-size="14" text-anchor="middle" fill="#111111">Dibatalkan, Menunggu jadi</text>
+<text x="805.0" y="1524.9" font-size="14" text-anchor="middle" fill="#111111">Bentrok</text>
+<rect x="360.0" y="1590.0" width="250.0" height="76.0" rx="0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.6"/>
+<text x="485.0" y="1624.4" font-size="14" text-anchor="middle" fill="#111111">Simpan perubahan, kirim</text>
+<text x="485.0" y="1641.4" font-size="14" text-anchor="middle" fill="#111111">notifikasi terdampak</text>
+<polygon points="485.0,1715.0 610.0,1753.0 485.0,1791.0 360.0,1753.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="485.0" y="1757.9" font-size="14" text-anchor="middle" fill="#111111">Berhasil tersimpan?</text>
+<rect x="360.0" y="1840.0" width="250.0" height="76.0" rx="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+<text x="485.0" y="1874.4" font-size="14" text-anchor="middle" fill="#111111">A-05 Daftar Data (pesan:</text>
+<text x="485.0" y="1891.4" font-size="14" text-anchor="middle" fill="#111111">tersimpan)</text>
+<polygon points="485.0,1965.0 610.0,2003.0 485.0,2041.0 360.0,2003.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6"/>
+<text x="485.0" y="2007.9" font-size="14" text-anchor="middle" fill="#111111">Perbarui data lain?</text>
+<rect x="360.0" y="2090.0" width="250.0" height="76.0" rx="38.0" fill="#616161" stroke="#616161" stroke-width="1.6"/>
+<text x="485.0" y="2132.9" font-size="14" text-anchor="middle" fill="#ffffff">Selesai</text>
+<rect x="680.0" y="965.0" width="250.0" height="76.0" rx="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+<text x="805.0" y="1007.9" font-size="14" text-anchor="middle" fill="#111111">Pesan validasi data</text>
+<rect x="1000.0" y="965.0" width="250.0" height="76.0" rx="38.0" fill="#ffffff" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1125.0" y="1007.9" font-size="14" text-anchor="middle" fill="#111111">Kembali ke A-06</text>
+<rect x="680.0" y="1090.0" width="250.0" height="76.0" rx="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+<text x="805.0" y="1132.9" font-size="14" text-anchor="middle" fill="#111111">Jadwal bentrok</text>
+<rect x="1000.0" y="1090.0" width="250.0" height="76.0" rx="38.0" fill="#ffffff" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1125.0" y="1132.9" font-size="14" text-anchor="middle" fill="#111111">Kembali ke A-06</text>
+<rect x="680.0" y="1715.0" width="250.0" height="76.0" rx="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+<text x="805.0" y="1757.9" font-size="14" text-anchor="middle" fill="#111111">Gagal menyimpan</text>
+<rect x="1000.0" y="1715.0" width="250.0" height="76.0" rx="38.0" fill="#ffffff" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1125.0" y="1757.9" font-size="14" text-anchor="middle" fill="#111111">Kembali ke A-05</text>
+<rect x="680.0" y="1965.0" width="250.0" height="76.0" rx="38.0" fill="#ffffff" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="805.0" y="2007.9" font-size="14" text-anchor="middle" fill="#111111">Kembali ke A-01</text>
+<rect x="1000.0" y="1340.0" width="250.0" height="76.0" rx="38.0" fill="#ffffff" stroke="#777777" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1125.0" y="1382.9" font-size="14" text-anchor="middle" fill="#111111">Batal: kembali ke A-05</text>
+<text x="40" y="42" font-size="22" font-weight="700" fill="#111">Flow 4 - Admin mengelola ruangan, jadwal, fasilitas</text>
+<rect x="281.5" y="618.0" width="87" height="18" rx="4" fill="#fff"/>
+<text x="325.0" y="632.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Nonaktifkan</text>
+<rect x="441.5" y="674.0" width="87" height="18" rx="4" fill="#fff"/>
+<text x="485.0" y="688.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tambah/Ubah</text>
+<rect x="473.0" y="1049.0" width="24" height="18" rx="4" fill="#fff"/>
+<text x="485.0" y="1063.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Ya</text>
+<rect x="462.5" y="1174.0" width="45" height="18" rx="4" fill="#fff"/>
+<text x="485.0" y="1188.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tidak</text>
+<rect x="633.0" y="1243.0" width="24" height="18" rx="4" fill="#fff"/>
+<text x="645.0" y="1257.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Ya</text>
+<rect x="793.0" y="1424.0" width="24" height="18" rx="4" fill="#fff"/>
+<text x="805.0" y="1438.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Ya</text>
+<rect x="462.5" y="1299.0" width="45" height="18" rx="4" fill="#fff"/>
+<text x="485.0" y="1313.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tidak</text>
+<rect x="473.0" y="1799.0" width="24" height="18" rx="4" fill="#fff"/>
+<text x="485.0" y="1813.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Ya</text>
+<rect x="462.5" y="2049.0" width="45" height="18" rx="4" fill="#fff"/>
+<text x="485.0" y="2063.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tidak</text>
+<rect x="622.5" y="993.0" width="45" height="18" rx="4" fill="#fff"/>
+<text x="645.0" y="1007.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tidak</text>
+<rect x="633.0" y="1118.0" width="24" height="18" rx="4" fill="#fff"/>
+<text x="645.0" y="1132.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Ya</text>
+<rect x="622.5" y="1743.0" width="45" height="18" rx="4" fill="#fff"/>
+<text x="645.0" y="1757.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tidak</text>
+<rect x="633.0" y="1993.0" width="24" height="18" rx="4" fill="#fff"/>
+<text x="645.0" y="2007.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Ya</text>
+<rect x="942.5" y="1368.0" width="45" height="18" rx="4" fill="#fff"/>
+<text x="965.0" y="1382.0" font-size="12" font-weight="700" text-anchor="middle" fill="#333">Tidak</text>
+</svg>

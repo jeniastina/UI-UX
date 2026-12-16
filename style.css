@@ -490,6 +490,37 @@ a {
   font-weight: 700;
 }
 
+/* Gambar RuangKita pada kartu Pendidikan */
+.education-visual .shot {
+  position: absolute;
+  border-radius: 10px;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  box-shadow: 0 16px 36px rgba(17, 17, 17, 0.16);
+  transition: transform 0.45s ease;
+}
+
+.education-visual .shot-back {
+  width: 58%;
+  left: 6%;
+  top: 74px;
+  opacity: 0.9;
+}
+
+.education-visual .shot-front {
+  width: 70%;
+  right: -4%;
+  top: 112px;
+  z-index: 2;
+}
+
+.project-card:hover .education-visual .shot-front {
+  transform: translateY(-8px);
+}
+
+.project-card:hover .education-visual .shot-back {
+  transform: translateY(-4px);
+}
+
 @media (max-width: 900px) {
   .project-grid,
   .team-grid,
