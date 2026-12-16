@@ -1,27 +1,168 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pendidikan — Kelompok 01</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruang Kita — Portofolio UI/UX Pendidikan | Kelompok 01</title>
+<meta name="description" content="Portofolio studi kasus UI/UX Ruang Kita oleh Kelompok 01.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --bg:#F5F5F2; --surface:#FFFFFF; --ink:#111111; --muted:#656563;
+  --line:#DEDEDA; --accent:#F2D200; --sage:#DFE5CC; --cream:#E9E5DC;
+  --highlight:#F8F2C6; --radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "DM Sans",Arial,sans-serif}
+body.education{--highlight:#DFE5CC}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid #8a7500;outline-offset:4px}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;padding:12px 5vw;background:rgba(245,245,242,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;white-space:nowrap;letter-spacing:-.02em}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;flex:none}
+nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,30px)}
+nav a,.back-link{font-size:14px;font-weight:600;white-space:nowrap}
+nav a:hover,.back-link:hover{color:#736400}
+.back-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ink);padding:9px 18px;border-radius:999px}
+.back-link:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+main{width:min(1280px,90vw);margin:auto;padding:64px 0 60px}
+h1,h2,h3{font-family:"Space Grotesk","DM Sans",Arial,sans-serif;line-height:1.12}
+h1{font-size:clamp(60px,8vw,108px);letter-spacing:-.075em;margin:15px 0 24px}
+h2{font-size:clamp(28px,3.5vw,46px);letter-spacing:-.045em;margin:0 0 22px;max-width:100%}
+h3{font-size:clamp(19px,2vw,23px);letter-spacing:-.033em;margin:32px 0 8px}
+h2+h3{margin-top:14px}
+p{margin:0 0 16px;max-width:74ch}
+.lead{font-size:17px;line-height:1.6;color:var(--muted)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0}
+.hero-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px;align-items:stretch;margin-bottom:40px}
+.hero-intro{align-self:center;padding:20px 0}
+.hero-intro .lead{font-size:clamp(17px,2vw,21px);max-width:34ch}
+.hero-layout .hero{min-height:320px;border:1px solid var(--line);border-radius:var(--radius);background:var(--highlight);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-layout .hero::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-78px;top:-80px;background:var(--accent);opacity:.65}
+.hero-layout .hero::after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(17,17,17,.16);border-radius:50%;bottom:-106px;left:-70px}
+.hero-placeholder{position:relative;z-index:1;border:1px dashed rgba(17,17,17,.35);border-radius:18px;display:grid;place-items:center;color:#52534a;background:rgba(255,255,255,.4);width:74%;min-height:176px;text-align:center;padding:24px;font-weight:600}
+section{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,4vw,48px);margin-bottom:22px;scroll-margin-top:10px;min-width:0}
+section h2::before{content:"";display:block;width:44px;height:7px;border-radius:999px;background:var(--accent);margin-bottom:20px}
+section:nth-of-type(even) h2::before{background:#9cae6e}
+section>p.lead{margin-top:-9px;margin-bottom:26px}
+dl{display:grid;grid-template-columns: minmax(130px,180px) 1fr;gap:10px 24px;margin:18px 0;padding:20px;border-radius:16px;background:var(--bg)}
+dt{font-size:14px;font-weight:700;color:var(--muted)}dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:530px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
+th{background:var(--cream);font-weight:700;color:var(--ink)}
+tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#fafaf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;font-size:15px}
+.box b{font-family:"Space Grotesk",sans-serif;display:block;font-size:18px;line-height:1.3;margin-bottom:8px;letter-spacing:-.02em}
+.box p:last-child{margin-bottom:0}
+.img{background:#f6f6ef;border:1px dashed #b9bbb0;border-radius:16px;min-height:140px;display:grid;place-items:center;text-align:center;color:#64665a;padding:20px;font-size:14px;font-weight:600}
+.img.diagram{min-height:210px;background:#f2f4ea}
+.img.mockup{min-height:260px;background:#f5f1de}
+.sw{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.sw span{width:116px;min-height:78px;display:grid;place-items:center;background:var(--bg);border:1px dashed #b9bbb0;border-radius:12px;color:var(--muted);font-size:13px;font-weight:600}
+.btn{display:inline-flex;align-items:center;border-radius:999px;padding:11px 20px;margin:0 8px 6px 0;font-weight:700;font-size:14px}
+.b1{background:var(--accent);color:var(--ink)}.b2{border:1px solid var(--ink);color:var(--ink)}
+.muted{color:var(--muted)}a.link{font-weight:700;text-decoration:underline}
+footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{font-weight:700;color:var(--ink)}
+@media(max-width:980px){header{flex-wrap:wrap;gap:8px 16px}nav{order:3;justify-content:flex-start;overflow-x:auto;width:100%;padding:4px 0 2px}html{scroll-padding-top:136px}.hero-layout{grid-template-columns:1fr 1fr;gap:20px}.hero-layout .hero{min-height:260px}}
+@media(max-width:680px){main{width:90vw;padding-top:28px}.hero-layout{grid-template-columns:1fr;gap:14px;margin-bottom:24px}.hero-intro{padding:12px 0}h1{font-size:clamp(54px,13vw,78px);margin:12px 0 16px}.hero-layout .hero{min-height:230px}.hero-placeholder{min-height:145px}.back-link{padding:8px 12px;font-size:12px}nav{gap:18px}nav a{font-size:12px}section{padding:24px 20px;border-radius:20px}dl{grid-template-columns:1fr;gap:5px;padding:16px}dd{margin-bottom:9px}.img.mockup{min-height:190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="detail-page">
-  <header class="header">
-    <a href="index.html" class="brand">
-      <span class="brand-mark">01</span>
-      <span>Kelompok 01</span>
-    </a>
-    <a class="back-link" href="index.html">← Back</a>
-  </header>
+<body class="education">
+<header>
+<a href="index.html" class="brand" aria-label="Kembali ke website Kelompok 01"><span class="brand-mark">01</span><span>Kelompok 01</span></a>
+<nav aria-label="Navigasi portofolio"><a href="#overview">Overview</a><a href="#research">Research</a><a href="#solution">Solution</a><a href="#testing">Testing</a><a href="#impact">Impact</a></nav>
+<a href="index.html" class="back-link">← Back</a>
+</header>
+<main>
+<div class="hero-layout">
+<div class="hero-intro"><p class="eyebrow">UI/UX Portfolio · Pendidikan</p><h1>Ruang Kita</h1><p class="lead">Portofolio perancangan UI/UX untuk proyek pendidikan Ruang Kita.</p></div>
+<div class="img hero" role="img" aria-label="Area mockup produk Ruang Kita"><div class="hero-placeholder">Mockup produk</div></div>
+</div>
+<section id="overview">
+<h2>Project Overview &amp; Background</h2>
+<h3>Project Overview</h3>
+<p>Ruang Kita merupakan proyek UI/UX bidang pendidikan dari Kelompok 01. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<dl><dt>Durasi</dt><dd>—</dd><dt>Tools utama</dt><dd>Figma</dd><dt>Tim &amp; peran</dt><dd>Kelompok 01</dd></dl>
+<div class="scroll"><table>
+<thead><tr><th>Nama</th><th>Peran</th><th>Tanggung jawab utama</th></tr></thead>
+<tbody>
+<tr><td>Jeni Astina Siringo</td><td>Research</td><td>Mencari masalah dan data</td></tr>
+<tr><td>Mohamad Afton Ilman Huda</td><td>UI/UX</td><td>Merancang user flow dan interface</td></tr>
+<tr><td>Mohammad Hafidz Suhaiby</td><td>Content</td><td>Menyusun konten dan konsep</td></tr>
+<tr><td>Muhammad Rafif Imtithal</td><td>Developer</td><td>Mengembangkan prototype</td></tr>
+</tbody></table></div>
+<h3>Background</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+</section>
 
-  <main class="detail-main">
-    <div class="eyebrow">02 / PENDIDIKAN</div><h1>Pendidikan</h1><p class="detail-lead"></p>
-    <div class="detail-grid">
-      <div class="detail-panel large-panel"><span>PROBLEM</span><h2></h2><p></p></div>
-      <div class="detail-panel"><span>OPPORTUNITY</span><h2></h2><p></p></div>
-      <div class="detail-panel"><span>SOLUTION</span><h2></h2><p></p></div>
-    </div>
-  </main>
+<section id="research">
+<h2>Research Phase</h2>
+<p class="lead">Empathize dan Define.</p>
+<h3>Preambul</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<h3>Research Goal</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+<h3>Research Statistics</h3>
+<dl><dt>Durasi riset</dt><dd>—</dd><dt>Jumlah partisipan</dt><dd>—</dd><dt>Profil partisipan</dt><dd>Lorem ipsum dolor sit amet.</dd></dl>
+<h3>Data Collection</h3>
+<div class="grid"><div class="box"><b>Metode primer</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div><div class="box"><b>Metode sekunder</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div></div>
+<h3>Data Analysis &amp; Synthesis</h3>
+<p><b>Thematic Analysis → Affinity Diagram.</b> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+<div class="img diagram">Affinity diagram</div>
+<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Tema / masalah</th><th>Severity</th><th>Frequency</th><th>Reach</th><th>Visibility</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Consectetur adipiscing elit</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<h3>User Persona</h3>
+<div class="grid"><div class="img">Ilustrasi persona</div><div class="box"><b>User Persona</b><p>Lorem ipsum dolor sit amet.</p><p><b>Goals</b>Lorem ipsum dolor sit amet.</p><p><b>Pain points</b>Lorem ipsum dolor sit amet.</p><p><b>Perilaku</b>Lorem ipsum dolor sit amet.</p></div></div>
+<h3>Output Define</h3>
+<dl><dt>POV</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>HMW</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>Research Questions</dt><dd>Lorem ipsum dolor sit amet.<br>Consectetur adipiscing elit.</dd></dl>
+</section>
+
+<section id="solution">
+<h2>Solution Phase</h2>
+<p class="lead">Ideate dan Prototyping.</p>
+<h3>Sketsa / Low-Fidelity Wireframe</h3>
+<div class="img mockup">Low-fidelity wireframe</div>
+<h3>Design System</h3>
+<p><b>Color</b></p>
+<div class="sw" aria-label="Palet warna belum tersedia"><span>Primary</span><span>Primary 2</span><span>Secondary</span><span>Secondary 2</span></div>
+<p><b>Typography</b> —</p>
+<p><b>Icon</b> —</p>
+<p><b>Button</b></p>
+<p><span class="btn b1">Primary Button</span><span class="btn b2">Secondary Button</span></p>
+<h3>Site Map</h3>
+<div class="img diagram">Site map</div>
+<h3>User Flow</h3>
+<div class="img diagram">User flow</div>
+<h3>High-Fidelity Design</h3>
+<div class="img mockup">High-fidelity design</div>
+<h3>Link Direct Prototype</h3>
+<p class="muted">Tautan prototipe belum tersedia.</p>
+</section>
+
+<section id="testing">
+<h2>Testing &amp; Iteration</h2>
+<h3>Rencana Usability Testing</h3>
+<dl><dt>Tujuan</dt><dd>Lorem ipsum dolor sit amet.</dd><dt>Partisipan</dt><dd>—</dd><dt>Skenario &amp; task</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd></dl>
+<h3>Matriks Usability</h3>
+<div class="scroll"><table><thead><tr><th>Matriks</th><th>Cara ukur</th><th>Hasil</th></tr></thead><tbody><tr><td>Efektivitas</td><td>Task success rate</td><td>—</td></tr><tr><td>Efisiensi</td><td>Waktu penyelesaian / jumlah klik</td><td>—</td></tr><tr><td>Kepuasan</td><td>Skor SUS</td><td>—</td></tr></tbody></table></div>
+<h3>Iterasi Desain: Before vs After</h3>
+<div class="scroll"><table><thead><tr><th>Temuan pengguna</th><th>Before</th><th>After</th><th>Alasan perubahan</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet.</td><td><div class="img" style="min-height:90px">Before</div></td><td><div class="img" style="min-height:90px">After</div></td><td>Lorem ipsum dolor sit amet.</td></tr></tbody></table></div>
+</section>
+
+<section id="impact">
+<h2>Impact</h2>
+<div class="grid">
+<div class="box"><b>Development Product</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+<div class="box"><b>Functionalization</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+<div class="box"><b>User Experience / Implementation</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+</div>
+</section>
+
+<footer><span>© 2026 Kelompok 01 · Ruang Kita</span><a href="index.html">Kembali ke website kelompok</a></footer>
+</main>
 </body>
 </html>
