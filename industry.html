@@ -5,66 +5,84 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DadukLink — Portofolio UI/UX Industri | Kelompok 01</title>
 <meta name="description" content="Portofolio studi kasus UI/UX DadukLink oleh Kelompok 01.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
 <style>
-:root{--bg:#fff;--surface:#fafafa;--ink:#000;--mute:#666;--line:#eaeaea;--accent:#0070f3;--accent-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root{--bg:#000;--surface:#0a0a0a;--ink:#ededed;--mute:#a1a1a1;--line:#2e2e2e;--accent:#52a8ff;--accent-ink:#000}}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Geist,system-ui,-apple-system,'Segoe UI',sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;padding:12px 20px}
-header b{font-weight:700;font-size:15px;margin-right:auto}
-header a{font-weight:500;font-size:14px;color:var(--mute);text-decoration:none}
-header a:hover,header a:focus-visible{color:var(--accent);text-decoration:underline}
-main{max-width:760px;margin:0 auto;padding:0 20px 80px}
-h1,h2,h3{line-height:1.15}
-h1{font-size:clamp(2.2rem,7vw,3.6rem);margin:14px 0 12px;font-weight:700;letter-spacing:-.045em;line-height:1.05}
-h2{font-size:1.9rem;margin:0 0 6px;font-weight:600;letter-spacing:-.03em}
-h3{font-size:1.1rem;margin:32px 0 6px;font-weight:600;letter-spacing:-.015em}
-section{padding:56px 0 8px;border-top:1px solid var(--line)}
-section:first-of-type{border-top:0}
-p{margin:0 0 14px;max-width:68ch}
-.lead{color:var(--mute);font-size:1.1rem}
-.eyebrow{color:var(--mute);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:60px 0 0}
-dl{display:grid;grid-template-columns:130px 1fr;gap:8px 16px;margin:12px 0}
-dt{font-weight:700;font-size:14px;color:var(--mute)}dd{margin:0}
-.scroll{overflow-x:auto;max-width:100%}
-table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:var(--surface);font-weight:500;color:var(--mute)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.box{background:var(--bg);box-shadow:0 0 0 1px var(--line);border-radius:6px;padding:14px 16px;font-size:15px}
-.box b{display:block;margin-bottom:4px}
-.img{border:2px dashed var(--line);border-radius:6px;min-height:140px;display:grid;place-items:center;color:var(--mute);font:14px Geist,system-ui,sans-serif;text-align:center;padding:12px;background:var(--surface)}
-.img.hero{min-height:300px;aspect-ratio:16/9}
-.img.diagram{min-height:200px}
-.img.mockup{min-height:230px}
-.sw{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
-.sw span{display:grid;place-items:center;width:92px;height:56px;border-radius:6px;border:1px dashed var(--line);font:12px Geist,system-ui,sans-serif;color:var(--mute);background:var(--surface)}
-.btn{display:inline-block;font:600 14px Geist,system-ui,sans-serif;padding:9px 18px;border-radius:6px;margin-right:8px}
-.b1{background:var(--ink);color:var(--bg)}.b2{border:1px solid var(--line);color:var(--ink)}
-a.link{color:var(--accent);font-weight:600}
-.muted{color:var(--mute)}
-footer{border-top:1px solid var(--line);max-width:720px;margin:0 auto;padding:22px 0 0;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:var(--accent);text-decoration:none}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-@media(max-width:560px){dl{grid-template-columns:1fr;gap:3px}dd{margin-bottom:8px}.eyebrow{margin-top:40px}header{gap:6px 13px}header b{width:100%;margin-right:0}.img.hero{min-height:160px}main{padding-left:16px;padding-right:16px}}
+:root {
+  --bg:#F5F5F2; --surface:#FFFFFF; --ink:#111111; --muted:#656563;
+  --line:#DEDEDA; --accent:#F2D200; --sage:#DFE5CC; --cream:#E9E5DC;
+  --highlight:#F8F2C6; --radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "DM Sans",Arial,sans-serif}
+body.education{--highlight:#DFE5CC}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid #8a7500;outline-offset:4px}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;padding:12px 5vw;background:rgba(245,245,242,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;white-space:nowrap;letter-spacing:-.02em}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;flex:none}
+nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,30px)}
+nav a,.back-link{font-size:14px;font-weight:600;white-space:nowrap}
+nav a:hover,.back-link:hover{color:#736400}
+.back-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ink);padding:9px 18px;border-radius:999px}
+.back-link:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+main{width:min(1280px,90vw);margin:auto;padding:64px 0 60px}
+h1,h2,h3{font-family:"Space Grotesk","DM Sans",Arial,sans-serif;line-height:1.12}
+h1{font-size:clamp(60px,8vw,108px);letter-spacing:-.075em;margin:15px 0 24px}
+h2{font-size:clamp(28px,3.5vw,46px);letter-spacing:-.045em;margin:0 0 22px;max-width:100%}
+h3{font-size:clamp(19px,2vw,23px);letter-spacing:-.033em;margin:32px 0 8px}
+h2+h3{margin-top:14px}
+p{margin:0 0 16px;max-width:74ch}
+.lead{font-size:17px;line-height:1.6;color:var(--muted)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0}
+.hero-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px;align-items:stretch;margin-bottom:40px}
+.hero-intro{align-self:center;padding:20px 0}
+.hero-intro .lead{font-size:clamp(17px,2vw,21px);max-width:34ch}
+.hero-layout .hero{min-height:320px;border:1px solid var(--line);border-radius:var(--radius);background:var(--highlight);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-layout .hero::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-78px;top:-80px;background:var(--accent);opacity:.65}
+.hero-layout .hero::after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(17,17,17,.16);border-radius:50%;bottom:-106px;left:-70px}
+.hero-placeholder{position:relative;z-index:1;border:1px dashed rgba(17,17,17,.35);border-radius:18px;display:grid;place-items:center;color:#52534a;background:rgba(255,255,255,.4);width:74%;min-height:176px;text-align:center;padding:24px;font-weight:600}
+section{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,4vw,48px);margin-bottom:22px;scroll-margin-top:10px;min-width:0}
+section h2::before{content:"";display:block;width:44px;height:7px;border-radius:999px;background:var(--accent);margin-bottom:20px}
+section:nth-of-type(even) h2::before{background:#9cae6e}
+section>p.lead{margin-top:-9px;margin-bottom:26px}
+dl{display:grid;grid-template-columns: minmax(130px,180px) 1fr;gap:10px 24px;margin:18px 0;padding:20px;border-radius:16px;background:var(--bg)}
+dt{font-size:14px;font-weight:700;color:var(--muted)}dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.scroll{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:530px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
+th{background:var(--cream);font-weight:700;color:var(--ink)}
+tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#fafaf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;font-size:15px}
+.box b{font-family:"Space Grotesk",sans-serif;display:block;font-size:18px;line-height:1.3;margin-bottom:8px;letter-spacing:-.02em}
+.box p:last-child{margin-bottom:0}
+.img{background:#f6f6ef;border:1px dashed #b9bbb0;border-radius:16px;min-height:140px;display:grid;place-items:center;text-align:center;color:#64665a;padding:20px;font-size:14px;font-weight:600}
+.img.diagram{min-height:210px;background:#f2f4ea}
+.img.mockup{min-height:260px;background:#f5f1de}
+.sw{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.sw span{width:116px;min-height:78px;display:grid;place-items:center;background:var(--bg);border:1px dashed #b9bbb0;border-radius:12px;color:var(--muted);font-size:13px;font-weight:600}
+.btn{display:inline-flex;align-items:center;border-radius:999px;padding:11px 20px;margin:0 8px 6px 0;font-weight:700;font-size:14px}
+.b1{background:var(--accent);color:var(--ink)}.b2{border:1px solid var(--ink);color:var(--ink)}
+.muted{color:var(--muted)}a.link{font-weight:700;text-decoration:underline}
+footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{font-weight:700;color:var(--ink)}
+@media(max-width:980px){header{flex-wrap:wrap;gap:8px 16px}nav{order:3;justify-content:flex-start;overflow-x:auto;width:100%;padding:4px 0 2px}html{scroll-padding-top:136px}.hero-layout{grid-template-columns:1fr 1fr;gap:20px}.hero-layout .hero{min-height:260px}}
+@media(max-width:680px){main{width:90vw;padding-top:28px}.hero-layout{grid-template-columns:1fr;gap:14px;margin-bottom:24px}.hero-intro{padding:12px 0}h1{font-size:clamp(54px,13vw,78px);margin:12px 0 16px}.hero-layout .hero{min-height:230px}.hero-placeholder{min-height:145px}.back-link{padding:8px 12px;font-size:12px}nav{gap:18px}nav a{font-size:12px}section{padding:24px 20px;border-radius:20px}dl{grid-template-columns:1fr;gap:5px;padding:16px}dd{margin-bottom:9px}.img.mockup{min-height:190px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
+<body class="industry">
 <header>
-<b>DadukLink</b>
-<a href="#overview">Overview</a><a href="#research">Research</a><a href="#solution">Solution</a><a href="#testing">Testing</a><a href="#impact">Impact</a>
-<a href="index.html" aria-label="Kembali ke website Kelompok 01">← Kelompok 01</a>
+<a href="index.html" class="brand" aria-label="Kembali ke website Kelompok 01"><span class="brand-mark">01</span><span>Kelompok 01</span></a>
+<nav aria-label="Navigasi portofolio"><a href="#overview">Overview</a><a href="#research">Research</a><a href="#solution">Solution</a><a href="#testing">Testing</a><a href="#impact">Impact</a></nav>
+<a href="index.html" class="back-link">← Back</a>
 </header>
 <main>
-<p class="eyebrow">Kelompok 01 · Industri</p>
-<h1>DadukLink</h1>
-<p class="lead">Portofolio perancangan UI/UX untuk proyek industri DadukLink.</p>
-<div class="img hero" role="img" aria-label="Area mockup produk DadukLink">Mockup produk</div>
-
+<div class="hero-layout">
+<div class="hero-intro"><p class="eyebrow">UI/UX Portfolio · Industri</p><h1>DadukLink</h1><p class="lead">Portofolio perancangan UI/UX untuk proyek industri DadukLink.</p></div>
+<div class="img hero" role="img" aria-label="Area mockup produk DadukLink"><div class="hero-placeholder">Mockup produk</div></div>
+</div>
 <section id="overview">
 <h2>Project Overview &amp; Background</h2>
 <h3>Project Overview</h3>
