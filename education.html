@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ruang Kita — Portofolio UI/UX Pendidikan | Kelompok 01</title>
-<meta name="description" content="Portofolio studi kasus UI/UX Ruang Kita oleh Kelompok 01.">
+<title>RuangKita — Portofolio UI/UX Pendidikan | Kelompok 01</title>
+<meta name="description" content="Portofolio studi kasus UI/UX RuangKita oleh Kelompok 01.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
 <style>
 :root {
@@ -67,6 +67,17 @@ tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#fafa
 .muted{color:var(--muted)}a.link{font-weight:700;text-decoration:underline}
 footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{font-weight:700;color:var(--ink)}
+.fig{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
+.fig-cap{font-size:13px;color:var(--muted);margin:8px 0 18px}
+.flow-tabs{display:grid;gap:18px}
+.flow-tabs details{border:1px solid var(--line);border-radius:16px;padding:14px 18px;background:var(--bg)}
+.flow-tabs summary{cursor:pointer;font-weight:700}
+.flow-tabs details img{margin:14px auto 0;max-width:760px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:18px}
+.gallery figure{margin:0}.gallery a{display:block}.gallery figcaption{font-size:13px;font-weight:600;margin-top:8px}
+.gallery h4{grid-column:1/-1;margin:10px 0 -4px;font-family:"Space Grotesk",sans-serif;font-size:16px}
+.hero-shot{position:relative;z-index:1;width:84%;border-radius:14px;box-shadow:0 18px 40px rgba(17,17,17,.18);border:1px solid var(--line)}
+ul.clean{margin:0;padding-left:18px}ul.clean li{margin-bottom:4px}
 @media(max-width:980px){header{flex-wrap:wrap;gap:8px 16px}nav{order:3;justify-content:flex-start;overflow-x:auto;width:100%;padding:4px 0 2px}html{scroll-padding-top:136px}.hero-layout{grid-template-columns:1fr 1fr;gap:20px}.hero-layout .hero{min-height:260px}}
 @media(max-width:680px){main{width:90vw;padding-top:28px}.hero-layout{grid-template-columns:1fr;gap:14px;margin-bottom:24px}.hero-intro{padding:12px 0}h1{font-size:clamp(54px,13vw,78px);margin:12px 0 16px}.hero-layout .hero{min-height:230px}.hero-placeholder{min-height:145px}.back-link{padding:8px 12px;font-size:12px}nav{gap:18px}nav a{font-size:12px}section{padding:24px 20px;border-radius:20px}dl{grid-template-columns:1fr;gap:5px;padding:16px}dd{margin-bottom:9px}.img.mockup{min-height:190px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -80,89 +91,169 @@ footer a{font-weight:700;color:var(--ink)}
 </header>
 <main>
 <div class="hero-layout">
-<div class="hero-intro"><p class="eyebrow">UI/UX Portfolio · Pendidikan</p><h1>Ruang Kita</h1><p class="lead">Portofolio perancangan UI/UX untuk proyek pendidikan Ruang Kita.</p></div>
-<div class="img hero" role="img" aria-label="Area mockup produk Ruang Kita"><div class="hero-placeholder">Mockup produk</div></div>
+<div class="hero-intro"><p class="eyebrow">UI/UX Portfolio · Pendidikan</p><h1>RuangKita</h1><p class="lead">Sistem informasi berbasis web untuk melihat ketersediaan ruang kelas, jadwal, dan fasilitas, serta mengajukan penggunaan ruangan.</p></div>
+<div class="img hero"><img class="hero-shot" src="images/ruangkita-hifi-01-beranda.png" alt="Tampilan Beranda RuangKita"></div>
 </div>
 <section id="overview">
 <h2>Project Overview &amp; Background</h2>
 <h3>Project Overview</h3>
-<p>Ruang Kita merupakan proyek UI/UX bidang pendidikan dari Kelompok 01. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-<dl><dt>Durasi</dt><dd>—</dd><dt>Tools utama</dt><dd>Figma</dd><dt>Tim &amp; peran</dt><dd>Kelompok 01</dd></dl>
+<p>RuangKita adalah sistem informasi berbasis web yang membantu mahasiswa mencari ruang kelas, melihat jadwal penggunaan dan kondisi fasilitas, serta mengajukan penggunaan ruangan. Sistem ini juga menyediakan halaman pengelolaan bagi admin atau petugas fakultas untuk memperbarui data ruangan, jadwal, dan fasilitas, serta memproses pengajuan mahasiswa.</p>
+<p>Penerapan awal dibatasi pada ruang kelas di satu fakultas Universitas Negeri Malang, dengan dua jenis pengguna: mahasiswa dan admin.</p>
+<dl><dt>Durasi</dt><dd>27 Agustus – 18 Desember 2026</dd><dt>Tools utama</dt><dd>Figma, draw.io</dd><dt>Tim &amp; peran</dt><dd>Kelompok 01</dd></dl>
 <div class="scroll"><table>
 <thead><tr><th>Nama</th><th>Peran</th><th>Tanggung jawab utama</th></tr></thead>
 <tbody>
 <tr><td>Jeni Astina Siringo</td><td>Research</td><td>Mencari masalah dan data</td></tr>
 <tr><td>Mohamad Afton Ilman Huda</td><td>UI/UX</td><td>Merancang user flow dan interface</td></tr>
 <tr><td>Mohammad Hafidz Suhaiby</td><td>Content</td><td>Menyusun konten dan konsep</td></tr>
-<tr><td>Muhammad Rafif Imtithal</td><td>Developer</td><td>Mengembangkan prototype</td></tr>
+<tr><td>Muhammad Rafif Imtithal</td><td>Developer</td><td>Mengembangkan prototipe</td></tr>
 </tbody></table></div>
 <h3>Background</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+<p>Ketika jadwal perkuliahan berubah, mahasiswa perlu mencari ruang kelas pengganti. Saat ini, informasi ruang kosong harus ditanyakan langsung ke pihak administrasi. Meski begitu, mahasiswa tetap belum bisa memastikan ruangan tersebut benar-benar dapat dipakai karena kelas lain mungkin juga membutuhkannya. Mahasiswa juga tidak mengetahui kondisi fasilitas di dalam ruangan, seperti AC, LCD, dan papan tulis.</p>
+<p>RuangKita dirancang agar informasi ketersediaan ruang, jadwal, dan fasilitas dapat diakses secara mandiri, sekaligus menyediakan alur pengajuan yang jelas sampai disetujui admin.</p>
 </section>
 
 <section id="research">
 <h2>Research Phase</h2>
 <p class="lead">Empathize dan Define.</p>
 <h3>Preambul</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<p>Riset dilakukan untuk memahami pengalaman mahasiswa saat menggunakan sistem informasi dan layanan kampus dalam kegiatan perkuliahan. Topiknya meliputi aplikasi yang dipakai, aktivitas, kendala, cara mengatasi kendala, dan harapan terhadap layanan kampus. Riset ini menjadi dasar agar masalah dirumuskan dari pengalaman pengguna, bukan dari asumsi pengembang.</p>
 <h3>Research Goal</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+<ul class="clean">
+<li>Mengidentifikasi sistem informasi dan media digital yang digunakan mahasiswa dalam perkuliahan.</li>
+<li>Menggali kendala saat menggunakan sistem informasi dan layanan kampus.</li>
+<li>Mengidentifikasi kebutuhan dan harapan mahasiswa terhadap layanan kampus.</li>
+<li>Mengelompokkan temuan sebagai dasar POV, HMW, dan Research Questions.</li>
+<li>Menyusun kebutuhan awal sistem untuk tahap desain dan pengembangan.</li>
+</ul>
 <h3>Research Statistics</h3>
-<dl><dt>Durasi riset</dt><dd>—</dd><dt>Jumlah partisipan</dt><dd>—</dd><dt>Profil partisipan</dt><dd>Lorem ipsum dolor sit amet.</dd></dl>
+<dl><dt>Durasi riset</dt><dd>5 – 15 November 2026 (11 hari)</dd><dt>Jumlah partisipan</dt><dd>3 mahasiswa (N1, N2, N3)</dd><dt>Profil partisipan</dt><dd>Mahasiswa semester 3 dan 5 Fakultas Ilmu Keolahragaan, Universitas Negeri Malang, dari Program Studi PJKR, Kesehatan Masyarakat, dan Ilmu Keolahragaan. Ketiganya menggunakan SIPEJAR dan SIAKAD; dua di antaranya juga SIMAWA.</dd></dl>
 <h3>Data Collection</h3>
-<div class="grid"><div class="box"><b>Metode primer</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div><div class="box"><b>Metode sekunder</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div></div>
+<div class="grid"><div class="box"><b>Metode primer</b>Wawancara dengan tiga mahasiswa, mencakup identitas akademik, aktivitas perkuliahan, sistem yang digunakan, pengalaman, kendala, cara mengatasi kendala, dan harapan perbaikan layanan.</div><div class="box"><b>Metode sekunder</b>Belum digunakan. Riset ini belum menyertakan observasi langsung, survei kuantitatif, maupun data sekunder.</div></div>
 <h3>Data Analysis &amp; Synthesis</h3>
-<p><b>Thematic Analysis → Affinity Diagram.</b> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-<div class="img diagram">Affinity diagram</div>
-<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Tema / masalah</th><th>Severity</th><th>Frequency</th><th>Reach</th><th>Visibility</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Consectetur adipiscing elit</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p><b>Thematic Analysis → Affinity Diagram.</b> Transkrip wawancara dibaca dan dirangkum, pernyataan bermakna serupa diberi kode, lalu dikelompokkan menjadi enam tema melalui affinity diagram. Kemunculan setiap tema kemudian dibandingkan pada ketiga narasumber.</p>
+<img class="fig" src="images/ruangkita-affinity-diagram.png" alt="Affinity diagram: enam tema temuan wawancara">
+<p class="fig-cap">Pengelompokan pernyataan wawancara ke dalam enam tema.</p>
+<img class="fig" src="images/ruangkita-frekuensi-temuan.png" alt="Diagram batang jumlah narasumber yang menyebutkan setiap tema">
+<p class="fig-cap">Jumlah narasumber yang menyebutkan setiap tema (n = 3). Angka ini statistik deskriptif, bukan dasar generalisasi.</p>
+<p style="font-size:14px" class="muted"><b>Cara membaca tabel:</b> <i>Severity</i> = seberapa parah dampaknya bagi mahasiswa; <i>Frequency</i> = berapa narasumber yang menyebutkan; <i>Reach</i> = seberapa banyak mahasiswa yang kemungkinan mengalaminya; <i>Visibility</i> = seberapa mudah masalah itu disadari. Penilaian ini dibuat tim berdasarkan hasil wawancara.</p>
+<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Tema / masalah</th><th>Severity</th><th>Frequency</th><th>Reach</th><th>Visibility</th></tr></thead><tbody><tr><td>Kendala akses SIPEJAR</td><td>Tinggi</td><td>3 dari 3</td><td>Tinggi</td><td>Tinggi</td></tr><tr><td>Tampilan dan kemudahan penggunaan</td><td>Sedang</td><td>2 dari 3</td><td>Sedang</td><td>Sedang</td></tr><tr><td>Media penyampaian dan pengumpulan tugas tersebar</td><td>Sedang</td><td>2 dari 3</td><td>Sedang</td><td>Sedang</td></tr><tr><td>Informasi ketersediaan ruang kelas</td><td>Sedang</td><td>1 dari 3</td><td>Sedang</td><td>Rendah</td></tr><tr><td>Informasi kondisi fasilitas kelas</td><td>Sedang</td><td>1 dari 3</td><td>Sedang</td><td>Sedang</td></tr><tr><td>Kanal aspirasi dan pengaduan</td><td>Rendah</td><td>1 dari 3</td><td>Rendah</td><td>Rendah</td></tr></tbody></table></div>
+<h3>Mengapa RuangKita dipilih</h3>
+<p>Walaupun kendala SIPEJAR paling sering muncul, penyebabnya (beban server dan jaringan) berada di luar kendali tim. Informasi ruang kelas dipilih karena dapat diselesaikan oleh produk mandiri, tidak memerlukan integrasi dengan SIAKAD, situasi penggunanya jelas (pemicu, langkah saat ini, dan hambatannya), dan keberhasilannya dapat diukur. Karena baru disampaikan oleh satu narasumber, kebutuhan ini masih perlu divalidasi kepada mahasiswa lain.</p>
 <h3>User Persona</h3>
-<div class="grid"><div class="img">Ilustrasi persona</div><div class="box"><b>User Persona</b><p>Lorem ipsum dolor sit amet.</p><p><b>Goals</b>Lorem ipsum dolor sit amet.</p><p><b>Pain points</b>Lorem ipsum dolor sit amet.</p><p><b>Perilaku</b>Lorem ipsum dolor sit amet.</p></div></div>
+<p class="muted" style="font-size:14px">Persona gabungan yang dirangkum dari wawancara ketiga narasumber.</p>
+<div class="grid"><div><img class="fig" src="images/ruangkita-persona.svg" alt="Ilustrasi persona Dinda Larasati"><dl style="margin-top:14px"><dt>Usia</dt><dd>20 tahun</dd><dt>Status</dt><dd>Mahasiswa semester 3, Fakultas Ilmu Keolahragaan, Universitas Negeri Malang</dd><dt>Aplikasi</dt><dd>SIPEJAR, SIAKAD, SIMAWA, Google Drive, WhatsApp</dd></dl></div>
+<div class="box"><b>Dinda Larasati</b><p>Mahasiswa aktif yang sering mengurus kelas pengganti ketika jadwal kuliah berubah. Ia ingin urusan kampus bisa diselesaikan lewat sistem tanpa harus bolak-balik ke bagian administrasi.</p>
+<p><b>Goals</b></p><ul class="clean"><li>Cepat menemukan ruang kelas kosong saat jadwal kuliah berubah.</li><li>Memastikan ruangan benar-benar bisa dipakai sebelum mengabari teman sekelas.</li><li>Mengetahui kondisi AC, LCD, dan papan tulis sebelum memilih ruangan.</li><li>Memakai sistem kampus yang tampilannya mudah dipahami.</li></ul>
+<p style="margin-top:14px"><b>Pain points</b></p><ul class="clean"><li>Informasi ruang kosong harus ditanyakan langsung ke bagian administrasi.</li><li>Belum ada kepastian karena kelas lain mungkin membutuhkan ruangan yang sama.</li><li>Kondisi fasilitas ruangan tidak diketahui sebelumnya.</li><li>SIPEJAR sering lambat atau gagal diakses saat ramai, sehingga ia panik menjelang tenggat tugas.</li><li>Tampilan sistem kampus terasa rumit.</li></ul>
+<p style="margin-top:14px"><b>Perilaku</b></p><ul class="clean"><li>Membuka SIPEJAR hampir setiap hari untuk memeriksa tugas dan informasi kuliah.</li><li>Menerima dan mengumpulkan tugas lewat beberapa media: SIPEJAR, Google Drive, WhatsApp, atau langsung ke dosen.</li><li>Saat sistem bermasalah, ia memuat ulang halaman, berganti perangkat, atau menghubungi dosen.</li></ul></div></div>
 <h3>Output Define</h3>
-<dl><dt>POV</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>HMW</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>Research Questions</dt><dd>Lorem ipsum dolor sit amet.<br>Consectetur adipiscing elit.</dd></dl>
+<dl><dt>Problem Statement</dt><dd>Mahasiswa membutuhkan cara yang lebih mudah untuk memperoleh informasi ketersediaan ruang kelas dan kondisi fasilitasnya. Saat jadwal berubah, mereka kesulitan mencari ruangan karena informasi penggunaan ruang belum bisa diakses secara mandiri.</dd><dt>POV</dt><dd>Mahasiswa membutuhkan sistem informasi ruang kelas yang menampilkan ketersediaan ruangan, jadwal penggunaan, lokasi, dan kondisi fasilitas agar dapat menemukan ruangan yang sesuai tanpa harus selalu bertanya langsung kepada petugas.</dd><dt>HMW</dt><dd>Bagaimana kita dapat membantu mahasiswa memperoleh informasi ketersediaan ruang kelas dan kondisi fasilitas secara mudah, sehingga mereka dapat menentukan ruangan yang sesuai dengan kebutuhan perkuliahan atau kegiatannya?</dd><dt>Research Questions</dt><dd>1. Kendala apa yang dialami mahasiswa ketika menggunakan sistem informasi kampus dalam perkuliahan?<br>2. Bagaimana kendala akses dan penggunaan sistem informasi kampus memengaruhi aktivitas akademik mahasiswa?<br>3. Informasi apa yang dibutuhkan mahasiswa ketika mencari ruang kelas untuk mengganti jadwal perkuliahan?<br>4. Informasi dan mekanisme seperti apa yang diharapkan mahasiswa untuk menyampaikan aspirasi atau melaporkan masalah kampus?</dd></dl>
 </section>
 
 <section id="solution">
 <h2>Solution Phase</h2>
 <p class="lead">Ideate dan Prototyping.</p>
 <h3>Sketsa / Low-Fidelity Wireframe</h3>
-<div class="img mockup">Low-fidelity wireframe</div>
+<p>Wireframe low-fidelity terdiri dari 16 layar: 11 layar mahasiswa (termasuk state hasil pencarian kosong, dialog konfirmasi, dan riwayat kosong) serta 5 layar admin. Klik gambar untuk memperbesar.</p>
+<div class="gallery">
+<h4>Mahasiswa</h4>
+<figure><a href="images/ruangkita-lofi-00-masuk-login.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-00-masuk-login.png" alt="Wireframe Masuk (Login)" loading="lazy"></a><figcaption>Masuk (Login)</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-01-beranda.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-01-beranda.png" alt="Wireframe Beranda" loading="lazy"></a><figcaption>Beranda</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-02-daftar-ruangan.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-02-daftar-ruangan.png" alt="Wireframe Daftar Ruangan" loading="lazy"></a><figcaption>Daftar Ruangan</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-03-pencarian-ruangan.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-03-pencarian-ruangan.png" alt="Wireframe Pencarian Ruangan" loading="lazy"></a><figcaption>Pencarian Ruangan</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-03b-hasil-kosong.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-03b-hasil-kosong.png" alt="Wireframe State: Hasil Pencarian Kosong" loading="lazy"></a><figcaption>State: Hasil Pencarian Kosong</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-04-detail-ruangan.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-04-detail-ruangan.png" alt="Wireframe Detail Ruangan" loading="lazy"></a><figcaption>Detail Ruangan</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-05-formulir-pengajuan.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-05-formulir-pengajuan.png" alt="Wireframe Formulir Pengajuan" loading="lazy"></a><figcaption>Formulir Pengajuan</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-05b-dialog-konfirmasi.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-05b-dialog-konfirmasi.png" alt="Wireframe State: Dialog Konfirmasi" loading="lazy"></a><figcaption>State: Dialog Konfirmasi</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-06-status-riwayat.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-06-status-riwayat.png" alt="Wireframe Status &amp; Riwayat" loading="lazy"></a><figcaption>Status &amp; Riwayat</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-06b-riwayat-kosong.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-06b-riwayat-kosong.png" alt="Wireframe State: Riwayat Kosong" loading="lazy"></a><figcaption>State: Riwayat Kosong</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-10-profil.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-10-profil.png" alt="Wireframe Profil" loading="lazy"></a><figcaption>Profil</figcaption></figure>
+<h4>Admin</h4>
+<figure><a href="images/ruangkita-lofi-07-dashboard-admin.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-07-dashboard-admin.png" alt="Wireframe Dashboard Admin" loading="lazy"></a><figcaption>Dashboard Admin</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-08-kelola-ruangan-jadwal.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-08-kelola-ruangan-jadwal.png" alt="Wireframe Kelola Ruangan &amp; Jadwal" loading="lazy"></a><figcaption>Kelola Ruangan &amp; Jadwal</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-09-kelola-pengajuan.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-09-kelola-pengajuan.png" alt="Wireframe Kelola Pengajuan" loading="lazy"></a><figcaption>Kelola Pengajuan</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-11-kelola-fasilitas.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-11-kelola-fasilitas.png" alt="Wireframe Kelola Fasilitas" loading="lazy"></a><figcaption>Kelola Fasilitas</figcaption></figure>
+<figure><a href="images/ruangkita-lofi-12-riwayat-pengajuan-admin.png" target="_blank"><img class="fig" src="images/ruangkita-lofi-12-riwayat-pengajuan-admin.png" alt="Wireframe Riwayat Pengajuan (Admin)" loading="lazy"></a><figcaption>Riwayat Pengajuan (Admin)</figcaption></figure>
+</div>
+<p style="margin-top:12px"><a class="link" href="https://www.figma.com/design/DZRWPSox2OVmMf49oMCwcR/RuangKita---Low-Fidelity-Wireframe?node-id=0-1" target="_blank" rel="noopener">Lihat wireframe di Figma ↗</a></p>
 <h3>Design System</h3>
 <p><b>Color</b></p>
-<div class="sw" aria-label="Palet warna belum tersedia"><span>Primary</span><span>Primary 2</span><span>Secondary</span><span>Secondary 2</span></div>
-<p><b>Typography</b> —</p>
-<p><b>Icon</b> —</p>
+<div class="sw" aria-label="Palet warna RuangKita"><span style="background:#1D4ED8;color:#fff;border:1px solid #1D4ED8;text-align:center;line-height:1.3">Primary<br>#1D4ED8</span><span style="background:#1E40AF;color:#fff;border:1px solid #1E40AF;text-align:center;line-height:1.3">Primary hover<br>#1E40AF</span><span style="background:#EFF6FF;color:#1F2937;border:1px solid #BFD3FB;text-align:center;line-height:1.3">Primary soft<br>#EFF6FF</span><span style="background:#1F2937;color:#fff;border:1px solid #1F2937;text-align:center;line-height:1.3">Teks utama<br>#1F2937</span><span style="background:#5B6472;color:#fff;border:1px solid #5B6472;text-align:center;line-height:1.3">Teks sekunder<br>#5B6472</span><span style="background:#F9FAFB;color:#1F2937;border:1px solid #E5E7EB;text-align:center;line-height:1.3">Latar<br>#F9FAFB</span><span style="background:#E5E7EB;color:#1F2937;border:1px solid #D1D5DB;text-align:center;line-height:1.3">Garis<br>#E5E7EB</span><span style="background:#848C99;color:#fff;border:1px solid #848C99;text-align:center;line-height:1.3">Border kontrol<br>#848C99</span></div>
+<p style="font-size:14px;margin-bottom:8px"><b>Warna status</b> — teks dan latar selalu berpasangan, dan setiap badge wajib berteks.</p>
+<p><span class="btn" style="background:#DCFCE7;color:#166534;padding:6px 14px;font-size:13px">Sukses</span><span class="btn" style="background:#FEF3C7;color:#92400E;padding:6px 14px;font-size:13px">Peringatan</span><span class="btn" style="background:#FEE2E2;color:#991B1B;padding:6px 14px;font-size:13px">Bahaya</span><span class="btn" style="background:#F3F4F6;color:#374151;padding:6px 14px;font-size:13px">Netral</span></p>
+<p><b>Typography</b> — Font Inter dengan skala ukuran/tinggi baris 28/36, 24/32, dan 20/28 (Bold 700), 18/26 (SemiBold 600), serta 16/24 dan 14/20 (Regular 400). Bobot yang dipakai hanya 400, 500, 600, dan 700.</p>
+<p><b>Icon</b> — Ikon garis (outline) yang mengikuti warna teks di sebelahnya. Ikon aksi selalu disertai teks, kecuali ikon di dalam badge status.</p>
 <p><b>Button</b></p>
-<p><span class="btn b1">Primary Button</span><span class="btn b2">Secondary Button</span></p>
+<p><span class="btn" style="background:#1D4ED8;color:#fff;border-radius:6px">Cari Ruangan</span><span class="btn" style="border:1px solid #848C99;background:#fff;color:#1F2937;border-radius:6px">Lihat Detail</span><span class="btn" style="color:#1D4ED8;border-radius:6px">Lihat semua</span><span class="btn" style="background:#B91C1C;color:#fff;border-radius:6px">Tolak Pengajuan</span></p>
+<p class="muted" style="font-size:14px">Empat varian tombol, yaitu Primary, Secondary, Tertiary, dan Destructive, masing-masing setinggi 40 px. Satu area hanya boleh memiliki satu tombol Primary.</p>
+<div class="flow-tabs" style="margin-bottom:16px">
+<details><summary>Lembar 01 — Warna</summary><a href="images/ruangkita-ds-01-warna.png" target="_blank"><img class="fig" src="images/ruangkita-ds-01-warna.png" alt="Design system: 01 — Warna" loading="lazy"></a></details>
+<details><summary>Lembar 02 — Tipografi &amp; Spacing</summary><a href="images/ruangkita-ds-02-tipografi-spacing.png" target="_blank"><img class="fig" src="images/ruangkita-ds-02-tipografi-spacing.png" alt="Design system: 02 — Tipografi &amp; Spacing" loading="lazy"></a></details>
+<details><summary>Lembar 03 — Ikon</summary><a href="images/ruangkita-ds-03-ikon.png" target="_blank"><img class="fig" src="images/ruangkita-ds-03-ikon.png" alt="Design system: 03 — Ikon" loading="lazy"></a></details>
+<details><summary>Lembar 04 — Tombol &amp; Aturan</summary><a href="images/ruangkita-ds-04-tombol-aturan.png" target="_blank"><img class="fig" src="images/ruangkita-ds-04-tombol-aturan.png" alt="Design system: 04 — Tombol &amp; Aturan" loading="lazy"></a></details>
+<details><summary>Lembar 05 — Komponen</summary><a href="images/ruangkita-ds-05-komponen.png" target="_blank"><img class="fig" src="images/ruangkita-ds-05-komponen.png" alt="Design system: 05 — Komponen" loading="lazy"></a></details>
+</div>
+<p><a class="link" href="https://www.figma.com/design/DZRWPSox2OVmMf49oMCwcR/RuangKita---Low-Fidelity-Wireframe?node-id=107-2" target="_blank" rel="noopener">Lihat design system lengkap di Figma ↗</a></p>
 <h3>Site Map</h3>
-<div class="img diagram">Site map</div>
+<div class="grid">
+<div class="box"><b>Mahasiswa</b><ul class="clean"><li>U-01 Halaman Masuk</li><li>M-01 Beranda<ul class="clean"><li>M-02 Pencarian dan Filter<ul class="clean"><li>M-03 Daftar Ruangan<ul class="clean"><li>M-04 Detail Ruangan<ul class="clean"><li>M-05 Formulir Pengajuan<ul class="clean"><li>M-06 Pengajuan Terkirim</li></ul></li></ul></li></ul></li></ul></li><li>M-07 Pengajuan Saya (Aktif &amp; Riwayat)<ul class="clean"><li>M-08 Detail Pengajuan</li></ul></li></ul></li></ul></div>
+<div class="box"><b>Admin</b><ul class="clean"><li>U-01 Halaman Masuk</li><li>A-01 Dashboard Admin<ul class="clean"><li>A-02 Daftar Pengajuan<ul class="clean"><li>A-03 Detail Pengajuan<ul class="clean"><li>A-04 Setujui / Tolak</li></ul></li></ul></li><li>A-05 Daftar Data (Ruangan, Jadwal, Fasilitas)<ul class="clean"><li>A-06 Tambah / Ubah Data</li></ul></li></ul></li></ul></div>
+</div>
 <h3>User Flow</h3>
-<div class="img diagram">User flow</div>
+<p>Empat alur utama, termasuk penanganan kondisi gagal seperti jadwal bentrok, slot terpakai, dan pengajuan kedaluwarsa. Klik untuk membuka setiap alur.</p>
+<div class="flow-tabs">
+<details open><summary>Flow 1 — Mahasiswa mencari ruangan dan mengajukan</summary><a href="images/ruangkita-userflow-1.svg" target="_blank"><img class="fig" src="images/ruangkita-userflow-1.svg" alt="User flow: Flow 1 — Mahasiswa mencari ruangan dan mengajukan" loading="lazy"></a></details>
+<details><summary>Flow 2 — Admin memproses pengajuan</summary><a href="images/ruangkita-userflow-2.svg" target="_blank"><img class="fig" src="images/ruangkita-userflow-2.svg" alt="User flow: Flow 2 — Admin memproses pengajuan" loading="lazy"></a></details>
+<details><summary>Flow 3 — Mahasiswa memantau dan membatalkan pengajuan</summary><a href="images/ruangkita-userflow-3.svg" target="_blank"><img class="fig" src="images/ruangkita-userflow-3.svg" alt="User flow: Flow 3 — Mahasiswa memantau dan membatalkan pengajuan" loading="lazy"></a></details>
+<details><summary>Flow 4 — Admin mengelola ruangan, jadwal, dan fasilitas</summary><a href="images/ruangkita-userflow-4.svg" target="_blank"><img class="fig" src="images/ruangkita-userflow-4.svg" alt="User flow: Flow 4 — Admin mengelola ruangan, jadwal, dan fasilitas" loading="lazy"></a></details>
+</div>
 <h3>High-Fidelity Design</h3>
-<div class="img mockup">High-fidelity design</div>
+<p>Desain akhir terdiri dari 16 layar yang sama dengan wireframe. Klik gambar untuk memperbesar.</p>
+<div class="gallery">
+<h4>Mahasiswa</h4>
+<figure><a href="images/ruangkita-hifi-00-masuk-login.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-00-masuk-login.png" alt="Masuk (Login)" loading="lazy"></a><figcaption>Masuk (Login)</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-01-beranda.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-01-beranda.png" alt="Beranda" loading="lazy"></a><figcaption>Beranda</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-02-daftar-ruangan.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-02-daftar-ruangan.png" alt="Daftar Ruangan" loading="lazy"></a><figcaption>Daftar Ruangan</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-03-pencarian-ruangan.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-03-pencarian-ruangan.png" alt="Pencarian Ruangan" loading="lazy"></a><figcaption>Pencarian Ruangan</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-03b-state-hasil-pencarian-kosong.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-03b-state-hasil-pencarian-kosong.png" alt="State: Hasil Pencarian Kosong" loading="lazy"></a><figcaption>State: Hasil Pencarian Kosong</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-04-detail-ruangan.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-04-detail-ruangan.png" alt="Detail Ruangan" loading="lazy"></a><figcaption>Detail Ruangan</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-05-formulir-pengajuan-konflik-jadwal.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-05-formulir-pengajuan-konflik-jadwal.png" alt="Formulir Pengajuan" loading="lazy"></a><figcaption>Formulir Pengajuan</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-05b-state-dialog-konfirmasi.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-05b-state-dialog-konfirmasi.png" alt="State: Dialog Konfirmasi" loading="lazy"></a><figcaption>State: Dialog Konfirmasi</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-06-status-dan-riwayat.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-06-status-dan-riwayat.png" alt="Status &amp; Riwayat" loading="lazy"></a><figcaption>Status &amp; Riwayat</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-06b-state-riwayat-kosong.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-06b-state-riwayat-kosong.png" alt="State: Riwayat Kosong" loading="lazy"></a><figcaption>State: Riwayat Kosong</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-10-profil.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-10-profil.png" alt="Profil" loading="lazy"></a><figcaption>Profil</figcaption></figure>
+<h4>Admin</h4>
+<figure><a href="images/ruangkita-hifi-07-dashboard-admin.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-07-dashboard-admin.png" alt="Dashboard Admin" loading="lazy"></a><figcaption>Dashboard Admin</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-08-kelola-ruangan-dan-jadwal.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-08-kelola-ruangan-dan-jadwal.png" alt="Kelola Ruangan &amp; Jadwal" loading="lazy"></a><figcaption>Kelola Ruangan &amp; Jadwal</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-09-kelola-pengajuan.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-09-kelola-pengajuan.png" alt="Kelola Pengajuan" loading="lazy"></a><figcaption>Kelola Pengajuan</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-11-kelola-fasilitas.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-11-kelola-fasilitas.png" alt="Kelola Fasilitas" loading="lazy"></a><figcaption>Kelola Fasilitas</figcaption></figure>
+<figure><a href="images/ruangkita-hifi-12-riwayat-pengajuan-admin.png" target="_blank"><img class="fig" src="images/ruangkita-hifi-12-riwayat-pengajuan-admin.png" alt="Riwayat Pengajuan (Admin)" loading="lazy"></a><figcaption>Riwayat Pengajuan (Admin)</figcaption></figure>
+</div>
 <h3>Link Direct Prototype</h3>
-<p class="muted">Tautan prototipe belum tersedia.</p>
+<p><a class="link" href="https://www.figma.com/design/DZRWPSox2OVmMf49oMCwcR/RuangKita---Low-Fidelity-Wireframe?node-id=111-2" target="_blank" rel="noopener">Lihat prototipe di Figma ↗</a></p>
 </section>
 
 <section id="testing">
 <h2>Testing &amp; Iteration</h2>
 <h3>Rencana Usability Testing</h3>
-<dl><dt>Tujuan</dt><dd>Lorem ipsum dolor sit amet.</dd><dt>Partisipan</dt><dd>—</dd><dt>Skenario &amp; task</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd></dl>
-<h3>Matriks Usability</h3>
-<div class="scroll"><table><thead><tr><th>Matriks</th><th>Cara ukur</th><th>Hasil</th></tr></thead><tbody><tr><td>Efektivitas</td><td>Task success rate</td><td>—</td></tr><tr><td>Efisiensi</td><td>Waktu penyelesaian / jumlah klik</td><td>—</td></tr><tr><td>Kepuasan</td><td>Skor SUS</td><td>—</td></tr></tbody></table></div>
+<dl><dt>Tujuan</dt><dd>Memastikan mahasiswa dapat menemukan ruangan yang tersedia dan mengajukan penggunaannya tanpa bantuan petugas, serta admin dapat memproses pengajuan tanpa bentrok jadwal.</dd><dt>Partisipan</dt><dd>3 mahasiswa Fakultas Ilmu Keolahragaan, Universitas Negeri Malang</dd><dt>Status</dt><dd>Direncanakan, belum dilaksanakan</dd><dt>Skenario &amp; task</dt><dd>1. Cari ruangan kosong untuk tanggal, jam, dan jumlah peserta tertentu, lalu ajukan penggunaannya.<br>2. Periksa status pengajuan dan batalkan sebelum jam mulai.<br>3. (Admin) Setujui atau tolak pengajuan yang menunggu.<br>4. (Admin) Perbarui kondisi fasilitas sebuah ruangan.</dd></dl>
+<h3>Metrik Usability</h3>
+<div class="scroll"><table><thead><tr><th>Metrik</th><th>Cara ukur</th><th>Hasil</th></tr></thead><tbody><tr><td>Efektivitas</td><td>Task success rate</td><td>Belum diuji</td></tr><tr><td>Efisiensi</td><td>Waktu menemukan ruangan dan jumlah klik</td><td>Belum diuji</td></tr><tr><td>Kepuasan</td><td>Skor SUS</td><td>Belum diuji</td></tr></tbody></table></div>
 <h3>Iterasi Desain: Before vs After</h3>
-<div class="scroll"><table><thead><tr><th>Temuan pengguna</th><th>Before</th><th>After</th><th>Alasan perubahan</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet.</td><td><div class="img" style="min-height:90px">Before</div></td><td><div class="img" style="min-height:90px">After</div></td><td>Lorem ipsum dolor sit amet.</td></tr></tbody></table></div>
+<p class="muted">Belum ada iterasi. Bagian ini akan diisi setelah usability testing dilakukan, mencakup temuan pengguna, tampilan sebelum dan sesudah revisi, serta alasan perubahannya.</p>
 </section>
 
 <section id="impact">
 <h2>Impact</h2>
 <div class="grid">
-<div class="box"><b>Development Product</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
-<div class="box"><b>Functionalization</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
-<div class="box"><b>User Experience / Implementation</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+<div class="box"><b>Development Product</b>Sistem web mandiri untuk satu fakultas dengan dua peran pengguna. Prototipe dapat dibangun dengan data simulasi tanpa integrasi ke SIAKAD, lalu dikembangkan secara bertahap.</div>
+<div class="box"><b>Functionalization</b>Mahasiswa dapat mencari ruangan, melihat jadwal, lokasi, kapasitas, dan fasilitas, mengajukan penggunaan, serta memantau status dan riwayatnya. Admin dapat mengelola data ruangan, jadwal, dan fasilitas, serta menyetujui atau menolak pengajuan. Sistem mencegah dua pengajuan disetujui pada ruangan dan waktu yang sama.</div>
+<div class="box"><b>User Experience / Implementation</b>Mahasiswa dapat mencari ruang kosong tanpa bertanya ke petugas dan memperoleh kepastian status pengajuannya. Dampaknya dapat diukur dari waktu menemukan ruangan, jumlah pertanyaan kepada petugas, dan jumlah pengajuan yang bertabrakan.</div>
 </div>
 </section>
 
-<footer><span>© 2026 Kelompok 01 · Ruang Kita</span><a href="index.html">Kembali ke website kelompok</a></footer>
+<footer><span>© 2026 Kelompok 01 · RuangKita</span><a href="index.html">Kembali ke website kelompok</a></footer>
 </main>
 </body>
 </html>

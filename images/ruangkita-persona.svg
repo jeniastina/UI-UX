@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi persona mahasiswa">
+  <rect width="400" height="300" fill="#EFF6FF"/>
+  <circle cx="330" cy="60" r="46" fill="#DBEAFE"/>
+  <rect x="40" y="228" width="320" height="10" rx="5" fill="#BFD3FB"/>
+  <!-- body -->
+  <path d="M130 228 C130 172 160 150 200 150 C240 150 270 172 270 228 Z" fill="#1D4ED8"/>
+  <path d="M184 152 L200 178 L216 152 Z" fill="#FFFFFF"/>
+  <!-- neck + head -->
+  <rect x="190" y="128" width="20" height="26" rx="8" fill="#E8B796"/>
+  <circle cx="200" cy="104" r="34" fill="#E8B796"/>
+  <!-- hijab / hair -->
+  <path d="M164 106 C162 70 186 58 200 58 C220 58 240 72 236 108 C234 92 222 80 200 80 C180 80 168 90 164 106 Z" fill="#1F2937"/>
+  <circle cx="188" cy="106" r="3.4" fill="#1F2937"/>
+  <circle cx="212" cy="106" r="3.4" fill="#1F2937"/>
+  <path d="M190 120 Q200 127 210 120" stroke="#1F2937" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- laptop -->
+  <rect x="150" y="196" width="100" height="34" rx="4" fill="#F9FAFB" stroke="#848C99" stroke-width="2"/>
+  <rect x="136" y="228" width="128" height="8" rx="4" fill="#848C99"/>
+  <circle cx="200" cy="213" r="5" fill="#1D4ED8"/>
+  <!-- floating cards: room + calendar -->
+  <g transform="translate(46 70)">
+    <rect width="78" height="58" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <rect x="10" y="10" width="34" height="8" rx="4" fill="#1F2937"/>
+    <rect x="10" y="24" width="58" height="6" rx="3" fill="#E5E7EB"/>
+    <rect x="10" y="38" width="40" height="12" rx="6" fill="#DCFCE7"/>
+    <circle cx="18" cy="44" r="3" fill="#166534"/>
+  </g>
+  <g transform="translate(290 128)">
+    <rect width="68" height="62" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <rect width="68" height="16" rx="8" fill="#1D4ED8"/>
+    <rect y="8" width="68" height="8" fill="#1D4ED8"/>
+    <g fill="#E5E7EB">
+      <rect x="9" y="24" width="10" height="10" rx="2"/><rect x="29" y="24" width="10" height="10" rx="2"/><rect x="49" y="24" width="10" height="10" rx="2"/>
+      <rect x="9" y="42" width="10" height="10" rx="2"/><rect x="49" y="42" width="10" height="10" rx="2"/>
+    </g>
+    <rect x="29" y="42" width="10" height="10" rx="2" fill="#1D4ED8"/>
+  </g>
+</svg>
