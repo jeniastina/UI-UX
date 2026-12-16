@@ -67,9 +67,69 @@ tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#fafa
 .muted{color:var(--muted)}a.link{font-weight:700;text-decoration:underline}
 footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{font-weight:700;color:var(--ink)}
+.fig{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
+.fig-cap{font-size:13px;color:var(--muted);margin:8px 0 18px}
+.flow-tabs{display:grid;gap:18px}
+.flow-tabs details{border:1px solid var(--line);border-radius:16px;padding:14px 18px;background:var(--bg)}
+.flow-tabs summary{cursor:pointer;font-weight:700}
+.flow-tabs details img{margin:14px auto 0;max-width:760px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:18px}
+.gallery figure{margin:0}.gallery a{display:block}.gallery figcaption{font-size:13px;font-weight:600;margin-top:8px}
+.gallery h4{grid-column:1/-1;margin:10px 0 -4px;font-family:"Space Grotesk",sans-serif;font-size:16px}
+.hero-shot{position:relative;z-index:1;width:84%;border-radius:14px;box-shadow:0 18px 40px rgba(17,17,17,.18);border:1px solid var(--line)}
+.aff-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 16px}
+.aff-toolbar span{font-size:13px;font-weight:700;color:var(--muted);margin-right:4px}
+.aff-filter{font:600 13px "DM Sans",Arial,sans-serif;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+.aff-filter[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.aff-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;transition:opacity .25s ease,transform .25s ease,border-color .25s ease}
+.aff-card.is-dim{opacity:.28}
+.aff-card.is-focus{border:2px solid #9cae6e;background:#f4f7ec}
+.aff-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.aff-cat{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.aff-card h4{font-family:"Space Grotesk",sans-serif;font-size:18px;letter-spacing:-.02em;margin:4px 0 12px;line-height:1.25}
+.aff-tag{flex:none;font-size:11px;font-weight:700;background:#9cae6e;color:#fff;border-radius:999px;padding:4px 10px}
+.aff-meter{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:13px;font-weight:600}
+.aff-dots{display:flex;gap:5px}
+.aff-dots i{width:22px;height:8px;border-radius:999px;background:var(--line)}
+.aff-dots i.on{background:var(--ink)}
+.aff-people{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.aff-people b{font:700 11px "DM Sans",Arial,sans-serif;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 9px;margin:0}
+.aff-card details summary{cursor:pointer;font-size:13px;font-weight:700}
+.aff-card details ul{margin:10px 0 0;padding-left:18px;font-size:14px}
+.aff-card details li{margin-bottom:6px}
+.aff-card details li em{font-style:normal;font-weight:700;color:var(--muted);font-size:12px}
+.note{font-size:13px;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 18px}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:14px;margin:18px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.stat strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:34px;letter-spacing:-.04em;line-height:1.1}
+.stat span{font-size:13px;color:var(--muted)}
+.iter{border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;background:var(--surface)}
+.iter-head{display:flex;gap:12px;align-items:flex-start}.iter-head p{margin:0}
+.iter-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;margin:16px 0 12px}
+.iter-pair figure{margin:0}.iter-pair figcaption{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.iter-pair p{font-size:14px;margin:8px 0 0}.iter-why{font-size:14px;margin:0;color:var(--muted)}
+.sev{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.sev.t{background:#FEE2E2;color:#991B1B}.sev.s{background:#FEF3C7;color:#92400E}.sev.r{background:#F3F4F6;color:#374151}
+ul.clean{margin:0;padding-left:18px}ul.clean li{margin-bottom:4px}
 @media(max-width:980px){header{flex-wrap:wrap;gap:8px 16px}nav{order:3;justify-content:flex-start;overflow-x:auto;width:100%;padding:4px 0 2px}html{scroll-padding-top:136px}.hero-layout{grid-template-columns:1fr 1fr;gap:20px}.hero-layout .hero{min-height:260px}}
 @media(max-width:680px){main{width:90vw;padding-top:28px}.hero-layout{grid-template-columns:1fr;gap:14px;margin-bottom:24px}.hero-intro{padding:12px 0}h1{font-size:clamp(54px,13vw,78px);margin:12px 0 16px}.hero-layout .hero{min-height:230px}.hero-placeholder{min-height:145px}.back-link{padding:8px 12px;font-size:12px}nav{gap:18px}nav a{font-size:12px}section{padding:24px 20px;border-radius:20px}dl{grid-template-columns:1fr;gap:5px;padding:16px}dd{margin-bottom:9px}.img.mockup{min-height:190px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.phone-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:18px}
+.phone-grid+p,.flow-tabs+p{margin-top:24px}
+.phone-grid figure{margin:0}.phone-grid a{display:block}
+.phone-grid img{display:block;width:100%;aspect-ratio:390/844;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:18px;background:#fff}
+.phone-grid figcaption{font-size:12px;font-weight:600;margin-top:8px;line-height:1.4}
+.phone-grid figcaption span{display:block;color:var(--muted);font-weight:700;font-size:11px;letter-spacing:.06em}
+.flow-tabs details .phone-grid{margin-top:14px}
+.hero-phones{position:relative;z-index:1;display:flex;gap:18px;align-items:flex-start;justify-content:center;height:100%;padding-top:34px;width:100%}
+.hero-phones img{width:min(38%,210px);aspect-ratio:390/844;object-fit:cover;object-position:top;border-radius:22px;border:1px solid var(--line);box-shadow:0 18px 40px rgba(17,17,17,.18)}
+.hero-phones img+img{margin-top:46px}
+.hero-layout .hero.phones{align-items:flex-start;max-height:420px}
+.aff-src{font-size:12px;font-weight:700;color:var(--muted);margin:-4px 0 12px}
+.quote{border-left:4px solid #C88A2B;background:var(--bg);border-radius:0 12px 12px 0;padding:12px 16px;margin:0 0 10px;font-size:15px}
+.quote small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
 </style>
 </head>
 <body class="industry">
@@ -80,85 +140,232 @@ footer a{font-weight:700;color:var(--ink)}
 </header>
 <main>
 <div class="hero-layout">
-<div class="hero-intro"><p class="eyebrow">UI/UX Portfolio · Industri</p><h1>DadukLink</h1><p class="lead">Portofolio perancangan UI/UX untuk proyek industri DadukLink.</p></div>
-<div class="img hero" role="img" aria-label="Area mockup produk DadukLink"><div class="hero-placeholder">Mockup produk</div></div>
+<div class="hero-intro"><p class="eyebrow">UI/UX Portfolio · Industri</p><h1>DadukLink</h1><p class="lead">Sistem informasi penawaran dan penjemputan daduk (daun tebu kering) yang mempertemukan petani tebu dengan pembeli lewat foto, lokasi, dan WhatsApp.</p></div>
+<div class="img hero phones"><div class="hero-phones"><img src="images/daduklink-hifi-03-dl01.jpg" alt="Tampilan Beranda Petani DadukLink"><img src="images/daduklink-hifi-32-dl10.jpg" alt="Tampilan Daftar Daduk untuk pembeli"></div></div>
 </div>
 <section id="overview">
 <h2>Project Overview &amp; Background</h2>
 <h3>Project Overview</h3>
-<p>DadukLink merupakan proyek UI/UX bidang industri dari Kelompok 01. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-<dl><dt>Durasi</dt><dd>—</dd><dt>Tools utama</dt><dd>Figma</dd><dt>Tim &amp; peran</dt><dd>Kelompok 01</dd></dl>
+<p>DadukLink adalah aplikasi web <i>mobile-first</i> untuk menawarkan dan menjemput daduk setelah panen tebu. Petani cukup memotret daduk, membagikan lokasi ladang, dan memilih batas waktu pengambilan. Pembeli atau pengepul dapat melihat daduk yang tersedia, menghubungi petani lewat WhatsApp, lalu menyepakati pengambilan. Sistem mencatat status penawaran dari <i>Tersedia</i> sampai <i>Diambil</i>.</p>
+<p>Harga, jumlah, dan jadwal jemput disepakati sendiri oleh kedua pihak di WhatsApp. DadukLink tidak menangani pembayaran, armada, maupun pengolahan daduk.</p>
+<dl><dt>Durasi</dt><dd>27 Agustus – 18 Desember 2026</dd><dt>Tools utama</dt><dd>Figma, draw.io</dd><dt>Pengguna</dt><dd>Petani tebu (pengguna utama) dan pembeli / pengepul daduk</dd><dt>Tim &amp; peran</dt><dd>Kelompok 01</dd></dl>
 <div class="scroll"><table>
 <thead><tr><th>Nama</th><th>Peran</th><th>Tanggung jawab utama</th></tr></thead>
 <tbody>
 <tr><td>Jeni Astina Siringo</td><td>Research</td><td>Mencari masalah dan data</td></tr>
 <tr><td>Mohamad Afton Ilman Huda</td><td>UI/UX</td><td>Merancang user flow dan interface</td></tr>
 <tr><td>Mohammad Hafidz Suhaiby</td><td>Content</td><td>Menyusun konten dan konsep</td></tr>
-<tr><td>Muhammad Rafif Imtithal</td><td>Developer</td><td>Mengembangkan prototype</td></tr>
+<tr><td>Muhammad Rafif Imtithal</td><td>Developer</td><td>Mengembangkan prototipe</td></tr>
 </tbody></table></div>
 <h3>Background</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+<p>Setelah panen, daun tebu kering (daduk) berserakan di ladang dan harus dibersihkan sebelum lahan dibajak dan ditanami kembali. Memindahkan daduk secara manual memerlukan biaya buruh, tenaga, dan waktu, padahal petani dikejar jadwal tanam. Karena itu, daduk umumnya dikumpulkan lalu dibakar, meski asapnya memicu keluhan warga dan apinya dikhawatirkan merembet ke ladang sebelah.</p>
+<p>Daduk sebenarnya bisa dimanfaatkan sebagai pakan, media jamur, atau pupuk organik, tetapi petani tidak memiliki alat untuk mengolahnya dan belum pernah didatangi pembeli yang mau mengambil dalam jumlah besar. DadukLink dirancang untuk mempertemukan petani dengan pembeli yang bersedia menjemput daduk segera setelah tebang.</p>
 </section>
 
 <section id="research">
 <h2>Research Phase</h2>
 <p class="lead">Empathize dan Define.</p>
 <h3>Preambul</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<p>Riset dilakukan untuk memahami pengalaman petani tebu dalam menangani daduk setelah panen: cara membersihkan lahan, biaya, waktu, dampak pembakaran, peluang pemanfaatan daduk, dan kebutuhan terhadap layanan digital. Hasilnya menjadi dasar perumusan masalah dan konsep DadukLink.</p>
 <h3>Research Goal</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+<ul class="clean">
+<li>Mengidentifikasi praktik penanganan daduk setelah panen.</li>
+<li>Menggali kendala biaya, waktu, tenaga, fasilitas, dan akses pasar.</li>
+<li>Memahami harapan petani terhadap layanan penawaran dan penjemputan daduk.</li>
+<li>Mengelompokkan temuan sebagai dasar POV, HMW, dan Research Questions.</li>
+<li>Merumuskan kebutuhan awal sistem untuk tahap desain dan pengembangan.</li>
+</ul>
 <h3>Research Statistics</h3>
-<dl><dt>Durasi riset</dt><dd>—</dd><dt>Jumlah partisipan</dt><dd>—</dd><dt>Profil partisipan</dt><dd>Lorem ipsum dolor sit amet.</dd></dl>
+<dl><dt>Durasi riset</dt><dd>Satu sesi wawancara tertulis lewat WhatsApp, sekitar 35 menit (pukul 19.32–20.07)</dd><dt>Jumlah partisipan</dt><dd>1 petani tebu (N1)</dd><dt>Profil partisipan</dt><dd>Petani tebu yang menggarap lahan sekitar satu hektar dan memakai buruh untuk membersihkan lahan. Terbiasa memakai WhatsApp, YouTube, Facebook, dan Google.</dd></dl>
 <h3>Data Collection</h3>
-<div class="grid"><div class="box"><b>Metode primer</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div><div class="box"><b>Metode sekunder</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div></div>
+<div class="grid"><div class="box"><b>Metode primer</b>Wawancara semi-terstruktur dalam bentuk percakapan tertulis WhatsApp dengan satu petani tebu. Topiknya meliputi pembersihan lahan, biaya dan tenaga, dampak pembakaran, pemanfaatan daduk, akses pembeli, dan harapan terhadap layanan digital.</div><div class="box"><b>Metode sekunder</b>Belum digunakan. Riset ini belum menyertakan observasi lapangan, survei, maupun wawancara dengan pembeli atau pengepul.</div></div>
 <h3>Data Analysis &amp; Synthesis</h3>
-<p><b>Thematic Analysis → Affinity Diagram.</b> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-<div class="img diagram">Affinity diagram</div>
-<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Tema / masalah</th><th>Severity</th><th>Frequency</th><th>Reach</th><th>Visibility</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Consectetur adipiscing elit</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p><b>Thematic Analysis → Affinity Diagram.</b> Percakapan diurutkan berdasarkan waktu, pesan yang berulang karena tangkapan layar tumpang tindih dihapus, lalu pernyataan diberi kode dan dikelompokkan menjadi enam tema. Pilih kelompok untuk menyorot tema, atau buka setiap kartu untuk membaca buktinya.</p>
+<div class="aff-toolbar" role="group" aria-label="Filter kelompok tema"><span>Kelompok:</span><button type="button" class="aff-filter" data-filter="all" aria-pressed="true">Semua</button><button type="button" class="aff-filter" data-filter="now" aria-pressed="false">Kendala penanganan saat ini</button><button type="button" class="aff-filter" data-filter="need" aria-pressed="false">Akses pembeli &amp; harapan</button></div>
+<div class="aff-grid">
+<article class="aff-card" data-group="now"><div class="aff-head"><div><div class="aff-cat">T1 · Biaya dan tenaga</div><h4>Pembersihan lahan mahal dan butuh banyak tenaga</h4></div></div><p class="aff-src">Sumber: N1 · waktu chat 19.48–19.51</p><details><summary>Lihat bukti (3)</summary><ul><li>Memanggil 3–4 buruh dengan upah Rp70.000–Rp100.000 per orang per hari, di luar konsumsi.</li><li>Total biaya pembersihan diperkirakan lebih dari Rp1 juta.</li><li>“ya jelas masalah di tiga tiganya itu, mas, biaya, waktu, sama tenaga.”</li></ul></details></article>
+<article class="aff-card" data-group="now"><div class="aff-head"><div><div class="aff-cat">T2 · Waktu</div><h4>Persiapan lahan dikejar musim tanam</h4></div></div><p class="aff-src">Sumber: N1 · waktu chat 19.45; 19.51</p><details><summary>Lihat bukti (2)</summary><ul><li>Dari selesai tebang sampai siap dibajak butuh sekitar satu minggu untuk lahan satu hektar.</li><li>Musim hujan membuat prosesnya lebih lama.</li></ul></details></article>
+<article class="aff-card" data-group="now"><div class="aff-head"><div><div class="aff-cat">T3 · Lingkungan</div><h4>Pembakaran memicu keluhan dan rasa was-was</h4></div></div><p class="aff-src">Sumber: N1 · waktu chat 19.53–19.55</p><details><summary>Lihat bukti (2)</summary><ul><li>Pernah ada keluhan warga ketika asap mengarah ke jalan.</li><li>“takut apinya merembet ke ladang sebelah.”</li></ul></details></article>
+<article class="aff-card" data-group="now"><div class="aff-head"><div><div class="aff-cat">T4 · Pengolahan</div><h4>Daduk belum bisa diolah sendiri</h4></div></div><p class="aff-src">Sumber: N1 · waktu chat 19.43; 19.57</p><details><summary>Lihat bukti (3)</summary><ul><li>Tidak memiliki mesin pencacah; pengomposan dianggap terlalu lama.</li><li>Sebagian daduk diambil tetangga untuk pakan sapi, tetapi tidak habis satu ladang.</li><li>Sudah tahu manfaat daduk dari penyuluhan dan ponsel, tetapi tidak punya alat, waktu, dan tenaga.</li></ul></details></article>
+<article class="aff-card is-focus" data-group="need"><div class="aff-head"><div><div class="aff-cat">T5 · Akses pasar</div><h4>Belum ada pembeli yang mau menjemput langsung</h4></div><span class="aff-tag">Fokus DadukLink</span></div><p class="aff-src">Sumber: N1 · waktu chat 19.59–20.02</p><details><summary>Lihat bukti (3)</summary><ul><li>Belum pernah ada pengepul yang menawarkan pembelian dan pengambilan dalam jumlah besar.</li><li>Bersedia menawarkan daduk asalkan pembelinya nyata dan langsung datang.</li><li>“ngambilnya kudu cepet pas habis tebang”</li></ul></details></article>
+<article class="aff-card is-focus" data-group="need"><div class="aff-head"><div><div class="aff-cat">T6 · Kemudahan digital</div><h4>Cukup foto, lokasi, dan WhatsApp</h4></div><span class="aff-tag">Fokus DadukLink</span></div><p class="aff-src">Sumber: N1 · waktu chat 20.04–20.05</p><details><summary>Lihat bukti (3)</summary><ul><li>Menginginkan proses tanpa formulir panjang.</li><li>“tinggal potrek daduk di ladang, pencet tombol kirim lokasi”</li><li>Sehari-hari membuka YouTube dan Facebook; Google sesekali untuk informasi penyakit tebu.</li></ul></details></article>
+</div>
+<p class="fig-cap" style="margin-top:12px">Karena narasumber hanya satu, jumlah penyebutan tidak dipakai untuk menentukan prioritas. Setiap kartu menunjukkan bukti dan waktu pesan di percakapan.</p>
+<script>
+(function(){var b=document.querySelectorAll('.aff-filter'),c=document.querySelectorAll('.aff-card');b.forEach(function(x){x.addEventListener('click',function(){var f=x.dataset.filter;b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});c.forEach(function(k){k.classList.toggle('is-dim',!(f==='all'||k.dataset.group===f))})})})})();
+</script>
+<h3>Kutipan Kunci</h3>
+<div class="grid">
+<div class="quote">“ya jelas masalah di tiga tiganya itu, mas, biaya, waktu, sama tenaga.”<small>Kendala pembersihan bersifat gabungan, bukan hanya biaya.</small></div>
+<div class="quote">“takut apinya merembet ke ladang sebelah.”<small>Cara yang sekarang tidak sepenuhnya memberi rasa aman.</small></div>
+<div class="quote">“ngambilnya kudu cepet pas habis tebang”<small>Kecepatan penjemputan adalah syarat utama.</small></div>
+<div class="quote">“tinggal potrek daduk di ladang, pencet tombol kirim lokasi”<small>Pengguna menginginkan interaksi yang sederhana.</small></div>
+</div>
+<p style="font-size:14px;margin-top:18px" class="muted"><b>Cara membaca tabel:</b> <i>Severity</i> = seberapa parah dampaknya bagi petani; <i>Frequency</i> = berapa narasumber yang menyebutkan; <i>Reach</i> = seberapa banyak petani yang kemungkinan mengalaminya; <i>Visibility</i> = seberapa mudah masalah itu disadari. Penilaian ini dibuat tim berdasarkan hasil wawancara.</p>
+<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Tema / masalah</th><th>Severity</th><th>Frequency</th><th>Reach</th><th>Visibility</th></tr></thead><tbody>
+<tr><td>T1. Biaya dan tenaga pembersihan lahan</td><td>Tinggi</td><td>1 dari 1</td><td>Tinggi</td><td>Tinggi</td></tr>
+<tr><td>T2. Waktu persiapan lahan</td><td>Tinggi</td><td>1 dari 1</td><td>Tinggi</td><td>Sedang</td></tr>
+<tr><td>T3. Dampak pembakaran bagi lingkungan</td><td>Sedang</td><td>1 dari 1</td><td>Sedang</td><td>Tinggi</td></tr>
+<tr><td>T4. Keterbatasan pengolahan daduk</td><td>Sedang</td><td>1 dari 1</td><td>Sedang</td><td>Rendah</td></tr>
+<tr><td>T5. Akses ke pembeli yang mau menjemput</td><td>Tinggi</td><td>1 dari 1</td><td>Sedang</td><td>Rendah</td></tr>
+<tr><td>T6. Kemudahan layanan digital</td><td>Sedang</td><td>1 dari 1</td><td>Tinggi</td><td>Sedang</td></tr>
+</tbody></table></div>
+<h3>Mengapa DadukLink dipilih</h3>
+<p>Tim membandingkan tiga arah solusi. Penyewaan mesin pencacah bergantung pada pemilik mesin, operator, dan biaya alat. Edukasi pengolahan mudah dibuat, tetapi tetap membutuhkan waktu dan tenaga petani sehingga tidak menjawab kendala utama. Penawaran dan penjemputan daduk dipilih karena paling sesuai dengan harapan narasumber, alurnya jelas dari foto dan lokasi sampai komunikasi dengan pembeli, dan dapat dirancang sebagai prototipe sederhana. Kebutuhan pembeli dan kelayakan pengangkutannya masih perlu divalidasi.</p>
 <h3>User Persona</h3>
-<div class="grid"><div class="img">Ilustrasi persona</div><div class="box"><b>User Persona</b><p>Lorem ipsum dolor sit amet.</p><p><b>Goals</b>Lorem ipsum dolor sit amet.</p><p><b>Pain points</b>Lorem ipsum dolor sit amet.</p><p><b>Perilaku</b>Lorem ipsum dolor sit amet.</p></div></div>
+<p class="muted" style="font-size:14px">Persona disusun dari wawancara N1. Nama dan usia bersifat ilustratif.</p>
+<div class="grid"><div><img class="fig" src="images/daduklink-persona.svg" alt="Ilustrasi persona Pak Darmaji, petani tebu"><dl style="margin-top:14px"><dt>Usia</dt><dd>± 50 tahun</dd><dt>Status</dt><dd>Petani tebu, menggarap lahan sekitar satu hektar</dd><dt>Aplikasi</dt><dd>WhatsApp, YouTube, Facebook, Google</dd></dl></div>
+<div class="box"><b>Pak Darmaji</b><p>Petani tebu yang setiap selesai tebang harus segera membersihkan ladang agar bisa menanam lagi. Ia tahu daduk punya nilai, tetapi tidak punya alat, waktu, dan tenaga untuk mengolahnya sendiri.</p>
+<p><b>Goals</b></p><ul class="clean"><li>Ladang cepat bersih setelah tebang tanpa menambah biaya buruh.</li><li>Ada pembeli yang benar-benar datang dan menjemput daduk tepat waktu.</li><li>Menawarkan daduk cukup dengan foto, lokasi, dan WhatsApp.</li></ul>
+<p style="margin-top:14px"><b>Pain points</b></p><ul class="clean"><li>Biaya 3–4 buruh untuk membersihkan lahan bisa lebih dari Rp1 juta.</li><li>Persiapan lahan memakan sekitar satu minggu, lebih lama saat musim hujan.</li><li>Pembakaran memicu keluhan warga dan membuatnya khawatir api merembet.</li><li>Belum pernah ada pengepul yang mau mengambil daduk dalam jumlah besar.</li><li>Tidak menyukai pendaftaran dan formulir panjang.</li></ul>
+<p style="margin-top:14px"><b>Perilaku</b></p><ul class="clean"><li>Berkomunikasi dan berbagi foto lewat WhatsApp.</li><li>Membuka YouTube dan Facebook saat istirahat.</li><li>Sesekali mencari informasi penyakit tebu di Google.</li></ul></div></div>
 <h3>Output Define</h3>
-<dl><dt>POV</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>HMW</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>Research Questions</dt><dd>Lorem ipsum dolor sit amet.<br>Consectetur adipiscing elit.</dd></dl>
+<dl><dt>Problem Statement</dt><dd>Petani tebu kesulitan menemukan pihak yang bersedia menampung dan mengambil daduk dalam waktu yang sesuai dengan jadwal persiapan lahan. Akibatnya, alternatif selain pembakaran sulit diterapkan ketika tenaga, biaya, dan fasilitas terbatas.</dd><dt>POV</dt><dd>Petani tebu yang baru selesai panen membutuhkan cara sederhana untuk terhubung dengan pembeli daduk yang dapat menjemput langsung dan tepat waktu, karena mengelola daduk sendiri memerlukan biaya, tenaga, dan waktu yang terbatas.</dd><dt>HMW</dt><dd>Bagaimana kita dapat membantu petani tebu menawarkan daduk dan menemukan pembeli yang bersedia mengambilnya secara langsung serta tepat waktu melalui layanan digital yang mudah digunakan?</dd><dt>Research Questions</dt><dd>1. Bagaimana petani menangani daduk setelah panen dan kendala apa yang dialami?<br>2. Apa syarat petani untuk menyerahkan atau menjual daduk kepada pembeli?<br>3. Informasi apa yang dibutuhkan pembeli untuk memutuskan pengambilan daduk?<br>4. Bagaimana mekanisme harga, pengangkutan, dan konfirmasi penjemputan yang dapat diterima kedua pihak?<br>5. Apakah petani dapat menyelesaikan penawaran menggunakan foto, lokasi, dan WhatsApp?</dd></dl>
 </section>
 
 <section id="solution">
 <h2>Solution Phase</h2>
 <p class="lead">Ideate dan Prototyping.</p>
 <h3>Sketsa / Low-Fidelity Wireframe</h3>
-<div class="img mockup">Low-fidelity wireframe</div>
+<p>Wireframe low-fidelity disusun dalam skala abu-abu dengan tata letak, ukuran, dan teks yang sama dengan desain akhir. Berikut 16 layar utama dari alur petani dan pembeli. Klik gambar untuk melihat layar penuh.</p>
+<div class="phone-grid">
+<figure><a href="images/daduklink-lofi-01-dl00.png" target="_blank"><img src="images/daduklink-lofi-01-dl00.png" alt="DL 00 Mulai" loading="lazy"></a><figcaption><span>DL 00</span>Mulai</figcaption></figure>
+<figure><a href="images/daduklink-lofi-03-dl01.png" target="_blank"><img src="images/daduklink-lofi-03-dl01.png" alt="DL 01 Beranda Petani" loading="lazy"></a><figcaption><span>DL 01</span>Beranda Petani</figcaption></figure>
+<figure><a href="images/daduklink-lofi-05-dl02.png" target="_blank"><img src="images/daduklink-lofi-05-dl02.png" alt="DL 02 Foto Daduk" loading="lazy"></a><figcaption><span>DL 02</span>Foto Daduk</figcaption></figure>
+<figure><a href="images/daduklink-lofi-09-dl03.png" target="_blank"><img src="images/daduklink-lofi-09-dl03.png" alt="DL 03 Lokasi Ladang" loading="lazy"></a><figcaption><span>DL 03</span>Lokasi Ladang</figcaption></figure>
+<figure><a href="images/daduklink-lofi-12-dl03m.png" target="_blank"><img src="images/daduklink-lofi-12-dl03m.png" alt="DL 03m Lokasi Manual" loading="lazy"></a><figcaption><span>DL 03m</span>Lokasi Manual</figcaption></figure>
+<figure><a href="images/daduklink-lofi-14-dl04.png" target="_blank"><img src="images/daduklink-lofi-14-dl04.png" alt="DL 04 Batas Waktu Pengambilan" loading="lazy"></a><figcaption><span>DL 04</span>Batas Waktu Pengambilan</figcaption></figure>
+<figure><a href="images/daduklink-lofi-16-dl05.png" target="_blank"><img src="images/daduklink-lofi-16-dl05.png" alt="DL 05 Pratinjau Penawaran" loading="lazy"></a><figcaption><span>DL 05</span>Pratinjau Penawaran</figcaption></figure>
+<figure><a href="images/daduklink-lofi-18-dl06.png" target="_blank"><img src="images/daduklink-lofi-18-dl06.png" alt="DL 06 Penawaran Terbit" loading="lazy"></a><figcaption><span>DL 06</span>Penawaran Terbit</figcaption></figure>
+<figure><a href="images/daduklink-lofi-19-dl08-tersedia.png" target="_blank"><img src="images/daduklink-lofi-19-dl08-tersedia.png" alt="DL 08 Detail Penawaran" loading="lazy"></a><figcaption><span>DL 08</span>Detail Penawaran</figcaption></figure>
+<figure><a href="images/daduklink-lofi-25-dl09-kelola-tersedia.png" target="_blank"><img src="images/daduklink-lofi-25-dl09-kelola-tersedia.png" alt="DL 09 Kelola Status (lembar aksi)" loading="lazy"></a><figcaption><span>DL 09</span>Kelola Status (lembar aksi)</figcaption></figure>
+<figure><a href="images/daduklink-lofi-32-dl10.png" target="_blank"><img src="images/daduklink-lofi-32-dl10.png" alt="DL 10 Daftar Daduk" loading="lazy"></a><figcaption><span>DL 10</span>Daftar Daduk</figcaption></figure>
+<figure><a href="images/daduklink-lofi-35-dl11.png" target="_blank"><img src="images/daduklink-lofi-35-dl11.png" alt="DL 11 Detail Daduk" loading="lazy"></a><figcaption><span>DL 11</span>Detail Daduk</figcaption></figure>
+<figure><a href="images/daduklink-lofi-37-dl11a.png" target="_blank"><img src="images/daduklink-lofi-37-dl11a.png" alt="DL 11a Persetujuan Berbagi Kontak" loading="lazy"></a><figcaption><span>DL 11a</span>Persetujuan Berbagi Kontak</figcaption></figure>
+<figure><a href="images/daduklink-lofi-38-wa.png" target="_blank"><img src="images/daduklink-lofi-38-wa.png" alt="WA Negosiasi via WhatsApp" loading="lazy"></a><figcaption><span>WA</span>Negosiasi via WhatsApp</figcaption></figure>
+<figure><a href="images/daduklink-lofi-39-dl12.png" target="_blank"><img src="images/daduklink-lofi-39-dl12.png" alt="DL 12 Pengambilan Saya" loading="lazy"></a><figcaption><span>DL 12</span>Pengambilan Saya</figcaption></figure>
+<figure><a href="images/daduklink-lofi-41-dl12b.png" target="_blank"><img src="images/daduklink-lofi-41-dl12b.png" alt="DL 12b Konfirmasi Pengambilan" loading="lazy"></a><figcaption><span>DL 12b</span>Konfirmasi Pengambilan</figcaption></figure>
+</div>
+<p><a class="link" href="https://www.figma.com/design/IKS3OKDpzaNCn2Xp3j5zXN/DadukLink?node-id=0-1" target="_blank" rel="noopener">Lihat wireframe di Figma ↗</a></p>
 <h3>Design System</h3>
+<p>Arah visual diambil dari ladang tebu: hijau daun tua untuk aksi, ochre daun kering untuk sorotan, dan latar krem hangat yang tidak menyilaukan saat dipakai di bawah matahari.</p>
 <p><b>Color</b></p>
-<div class="sw" aria-label="Palet warna belum tersedia"><span>Primary</span><span>Primary 2</span><span>Secondary</span><span>Secondary 2</span></div>
-<p><b>Typography</b> —</p>
-<p><b>Icon</b> —</p>
+<div class="sw" aria-label="Palet warna DadukLink"><span style="background:#2D5A27;color:#fff;border:1px solid #2D5A27;text-align:center;line-height:1.3">Leaf · Primary<br>#2D5A27</span><span style="background:#22461E;color:#fff;border:1px solid #22461E;text-align:center;line-height:1.3">Leaf · Pressed<br>#22461E</span><span style="background:#E7EFE3;color:#1C241B;border:1px solid #C9DCC2;text-align:center;line-height:1.3">Leaf soft<br>#E7EFE3</span><span style="background:#C88A2B;color:#1C241B;border:1px solid #C88A2B;text-align:center;line-height:1.3">Ochre · Accent<br>#C88A2B</span><span style="background:#7A4E0E;color:#fff;border:1px solid #7A4E0E;text-align:center;line-height:1.3">Ochre ink<br>#7A4E0E</span><span style="background:#FBF0DA;color:#1C241B;border:1px solid #F0DDB0;text-align:center;line-height:1.3">Ochre soft<br>#FBF0DA</span><span style="background:#1F8E49;color:#fff;border:1px solid #1F8E49;text-align:center;line-height:1.3">WhatsApp<br>#1F8E49</span><span style="background:#F7F5F0;color:#1C241B;border:1px solid #E2DDD2;text-align:center;line-height:1.3">Canvas<br>#F7F5F0</span><span style="background:#1C241B;color:#fff;border:1px solid #1C241B;text-align:center;line-height:1.3">Teks utama<br>#1C241B</span><span style="background:#525C50;color:#fff;border:1px solid #525C50;text-align:center;line-height:1.3">Teks sekunder<br>#525C50</span><span style="background:#991B1B;color:#fff;border:1px solid #991B1B;text-align:center;line-height:1.3">Danger<br>#991B1B</span></div>
+<p style="font-size:14px;margin-bottom:8px"><b>Status penawaran</b> — selalu tampil sebagai teks, ikon, dan warna sekaligus, sehingga tetap terbaca tanpa membedakan warna.</p>
+<p><span class="btn" style="background:#E6F4EA;color:#1E5622;border:1px solid #A9D5B3;padding:6px 14px;font-size:13px">Tersedia</span><span class="btn" style="background:#FEF3C7;color:#8A5300;border:1px solid #F0D27C;padding:6px 14px;font-size:13px">Disepakati</span><span class="btn" style="background:#DBEAFE;color:#1E40AF;border:1px solid #A8C4F3;padding:6px 14px;font-size:13px">Diambil</span><span class="btn" style="background:#FEE2E2;color:#991B1B;border:1px solid #F1B5B5;padding:6px 14px;font-size:13px">Dibatalkan</span><span class="btn" style="background:#F3F4F6;color:#4B5563;border:1px solid #D1D5DB;padding:6px 14px;font-size:13px">Kedaluwarsa</span></p>
+<p><b>Typography</b> — Plus Jakarta Sans. Judul layar 24 px (ExtraBold 800), judul bagian 18 px, label tombol 17 px (Bold 700), teks isi minimal 16 px (Regular 400), dan metadata 13–14 px. Teks yang dibaca untuk mengambil keputusan tidak pernah di bawah 16 px.</p>
+<p><b>Icon</b> — Ikon garis 24 px dengan ketebalan 2 px dan ujung membulat (gaya Lucide), selalu didampingi teks pada tombol aksi.</p>
 <p><b>Button</b></p>
-<p><span class="btn b1">Primary Button</span><span class="btn b2">Secondary Button</span></p>
+<p><span class="btn" style="background:#2D5A27;color:#fff;border-radius:12px">Terbitkan Penawaran</span><span class="btn" style="border:1.5px solid #2D5A27;background:#fff;color:#2D5A27;border-radius:12px">Kelola Penawaran</span><span class="btn" style="background:#1F8E49;color:#fff;border-radius:12px">Hubungi Petani</span><span class="btn" style="background:#991B1B;color:#fff;border-radius:12px">Ya, Batalkan Penawaran</span><span class="btn" style="color:#2D5A27;text-decoration:underline">Periksa Lagi</span></p>
+<p class="muted" style="font-size:14px">Tombol utama setinggi 56 px dan tombol kecil 48 px agar mudah disentuh. Setiap layar hanya punya satu tombol Primary di bagian bawah. Warna hijau WhatsApp hanya dipakai untuk tombol yang membuka WhatsApp.</p>
+<div class="flow-tabs" style="margin-bottom:16px">
+<details><summary>Lembar 01 — Warna</summary><a href="images/daduklink-ds-01-warna.png" target="_blank"><img class="fig" src="images/daduklink-ds-01-warna.png" alt="Design system: 01 — Warna" loading="lazy"></a></details>
+<details><summary>Lembar 02 — Status Penawaran</summary><a href="images/daduklink-ds-02-status.png" target="_blank"><img class="fig" src="images/daduklink-ds-02-status.png" alt="Design system: 02 — Status Penawaran" loading="lazy"></a></details>
+<details><summary>Lembar 03 — Tipografi</summary><a href="images/daduklink-ds-03-tipografi.png" target="_blank"><img class="fig" src="images/daduklink-ds-03-tipografi.png" alt="Design system: 03 — Tipografi" loading="lazy"></a></details>
+<details><summary>Lembar 04 — Spasi, Radius &amp; Garis</summary><a href="images/daduklink-ds-04-spasi-radius.png" target="_blank"><img class="fig" src="images/daduklink-ds-04-spasi-radius.png" alt="Design system: 04 — Spasi, Radius &amp; Garis" loading="lazy"></a></details>
+<details><summary>Lembar 05 — Komponen Inti</summary><a href="images/daduklink-ds-05-komponen.png" target="_blank"><img class="fig" src="images/daduklink-ds-05-komponen.png" alt="Design system: 05 — Komponen Inti" loading="lazy"></a></details>
+</div>
+<p><a class="link" href="https://www.figma.com/design/IKS3OKDpzaNCn2Xp3j5zXN/DadukLink?node-id=6-12340" target="_blank" rel="noopener">Lihat design system di Figma ↗</a></p>
 <h3>Site Map</h3>
-<div class="img diagram">Site map</div>
+<p>DadukLink memiliki dua cabang setelah layar Mulai: Beranda Petani dan Beranda Pembeli. Fitur bertanda <i>Lanjutan</i> belum masuk prototipe awal.</p>
+<a href="images/daduklink-sitemap.jpg" target="_blank"><img class="fig" src="images/daduklink-sitemap.jpg" alt="Site map DadukLink" loading="lazy"></a>
 <h3>User Flow</h3>
-<div class="img diagram">User flow</div>
+<p>Tiga alur utama, termasuk penanganan kondisi gagal seperti nomor WhatsApp tidak valid, foto gagal diunggah, izin GPS ditolak, dan penawaran kedaluwarsa. Klik untuk membuka setiap alur.</p>
+<div class="flow-tabs">
+<details open><summary>Flow 1 — Petani membuat penawaran daduk</summary><a href="images/daduklink-userflow-1.jpg" target="_blank"><img class="fig" src="images/daduklink-userflow-1.jpg" alt="User flow: Flow 1 — Petani membuat penawaran daduk" loading="lazy"></a></details>
+<details><summary>Flow 2 — Pembeli mencari dan mengambil daduk (hipotesis)</summary><a href="images/daduklink-userflow-2.jpg" target="_blank"><img class="fig" src="images/daduklink-userflow-2.jpg" alt="User flow: Flow 2 — Pembeli mencari dan mengambil daduk (hipotesis)" loading="lazy"></a></details>
+<details><summary>Flow 3 — Petani mengelola status penawaran</summary><a href="images/daduklink-userflow-3.jpg" target="_blank"><img class="fig" src="images/daduklink-userflow-3.jpg" alt="User flow: Flow 3 — Petani mengelola status penawaran" loading="lazy"></a></details>
+</div>
 <h3>High-Fidelity Design</h3>
-<div class="img mockup">High-fidelity design</div>
+<p>Desain akhir terdiri dari 42 frame untuk layar DL 00 – DL 12b, termasuk keadaan galat, kosong, dan konfirmasi. Klik kelompok untuk membukanya, lalu klik gambar untuk melihat layar penuh.</p>
+<div class="flow-tabs">
+<details open><summary>Masuk (2 layar)</summary><div class="phone-grid">
+<figure><a href="images/daduklink-hifi-01-dl00.jpg" target="_blank"><img src="images/daduklink-hifi-01-dl00.jpg" alt="DL 00 Mulai" loading="lazy"></a><figcaption><span>DL 00</span>Mulai</figcaption></figure>
+<figure><a href="images/daduklink-hifi-02-dl00-error.jpg" target="_blank"><img src="images/daduklink-hifi-02-dl00-error.jpg" alt="DL 00 Mulai · nomor tidak valid" loading="lazy"></a><figcaption><span>DL 00</span>Mulai · nomor tidak valid</figcaption></figure>
+</div></details>
+<details><summary>Petani — membuat penawaran (16 layar)</summary><div class="phone-grid">
+<figure><a href="images/daduklink-hifi-03-dl01.jpg" target="_blank"><img src="images/daduklink-hifi-03-dl01.jpg" alt="DL 01 Beranda Petani" loading="lazy"></a><figcaption><span>DL 01</span>Beranda Petani</figcaption></figure>
+<figure><a href="images/daduklink-hifi-04-dl01-riwayat.jpg" target="_blank"><img src="images/daduklink-hifi-04-dl01-riwayat.jpg" alt="DL 01 Beranda · Riwayat Penawaran" loading="lazy"></a><figcaption><span>DL 01</span>Beranda · Riwayat Penawaran</figcaption></figure>
+<figure><a href="images/daduklink-hifi-05-dl02.jpg" target="_blank"><img src="images/daduklink-hifi-05-dl02.jpg" alt="DL 02 Foto Daduk" loading="lazy"></a><figcaption><span>DL 02</span>Foto Daduk</figcaption></figure>
+<figure><a href="images/daduklink-hifi-06-dl02-berhasil.jpg" target="_blank"><img src="images/daduklink-hifi-06-dl02-berhasil.jpg" alt="DL 02 Foto · berhasil diunggah" loading="lazy"></a><figcaption><span>DL 02</span>Foto · berhasil diunggah</figcaption></figure>
+<figure><a href="images/daduklink-hifi-07-dl02-gagal.jpg" target="_blank"><img src="images/daduklink-hifi-07-dl02-gagal.jpg" alt="DL 02 Foto · gagal unggah" loading="lazy"></a><figcaption><span>DL 02</span>Foto · gagal unggah</figcaption></figure>
+<figure><a href="images/daduklink-hifi-08-dl02-terlalu-besar.jpg" target="_blank"><img src="images/daduklink-hifi-08-dl02-terlalu-besar.jpg" alt="DL 02 Foto · berkas terlalu besar" loading="lazy"></a><figcaption><span>DL 02</span>Foto · berkas terlalu besar</figcaption></figure>
+<figure><a href="images/daduklink-hifi-09-dl03.jpg" target="_blank"><img src="images/daduklink-hifi-09-dl03.jpg" alt="DL 03 Lokasi Ladang" loading="lazy"></a><figcaption><span>DL 03</span>Lokasi Ladang</figcaption></figure>
+<figure><a href="images/daduklink-hifi-10-dl03-izin-gps.jpg" target="_blank"><img src="images/daduklink-hifi-10-dl03-izin-gps.jpg" alt="DL 03 Lokasi · dialog izin GPS" loading="lazy"></a><figcaption><span>DL 03</span>Lokasi · dialog izin GPS</figcaption></figure>
+<figure><a href="images/daduklink-hifi-11-dl03-gps-berhasil.jpg" target="_blank"><img src="images/daduklink-hifi-11-dl03-gps-berhasil.jpg" alt="DL 03 Lokasi · GPS berhasil" loading="lazy"></a><figcaption><span>DL 03</span>Lokasi · GPS berhasil</figcaption></figure>
+<figure><a href="images/daduklink-hifi-12-dl03m.jpg" target="_blank"><img src="images/daduklink-hifi-12-dl03m.jpg" alt="DL 03m Lokasi Manual (izin ditolak)" loading="lazy"></a><figcaption><span>DL 03m</span>Lokasi Manual (izin ditolak)</figcaption></figure>
+<figure><a href="images/daduklink-hifi-13-dl03m-error.jpg" target="_blank"><img src="images/daduklink-hifi-13-dl03m-error.jpg" alt="DL 03m Lokasi Manual · belum lengkap" loading="lazy"></a><figcaption><span>DL 03m</span>Lokasi Manual · belum lengkap</figcaption></figure>
+<figure><a href="images/daduklink-hifi-14-dl04.jpg" target="_blank"><img src="images/daduklink-hifi-14-dl04.jpg" alt="DL 04 Batas Waktu Pengambilan" loading="lazy"></a><figcaption><span>DL 04</span>Batas Waktu Pengambilan</figcaption></figure>
+<figure><a href="images/daduklink-hifi-15-dl04-terisi.jpg" target="_blank"><img src="images/daduklink-hifi-15-dl04-terisi.jpg" alt="DL 04 Batas Waktu · sudah dipilih" loading="lazy"></a><figcaption><span>DL 04</span>Batas Waktu · sudah dipilih</figcaption></figure>
+<figure><a href="images/daduklink-hifi-16-dl05.jpg" target="_blank"><img src="images/daduklink-hifi-16-dl05.jpg" alt="DL 05 Pratinjau Penawaran" loading="lazy"></a><figcaption><span>DL 05</span>Pratinjau Penawaran</figcaption></figure>
+<figure><a href="images/daduklink-hifi-17-dl05-setuju.jpg" target="_blank"><img src="images/daduklink-hifi-17-dl05-setuju.jpg" alt="DL 05 Pratinjau · persetujuan dicentang" loading="lazy"></a><figcaption><span>DL 05</span>Pratinjau · persetujuan dicentang</figcaption></figure>
+<figure><a href="images/daduklink-hifi-18-dl06.jpg" target="_blank"><img src="images/daduklink-hifi-18-dl06.jpg" alt="DL 06 Penawaran Terbit" loading="lazy"></a><figcaption><span>DL 06</span>Penawaran Terbit</figcaption></figure>
+</div></details>
+<details><summary>Petani — mengelola status penawaran (13 layar)</summary><div class="phone-grid">
+<figure><a href="images/daduklink-hifi-19-dl08-tersedia.jpg" target="_blank"><img src="images/daduklink-hifi-19-dl08-tersedia.jpg" alt="DL 08 Detail · Tersedia" loading="lazy"></a><figcaption><span>DL 08</span>Detail · Tersedia</figcaption></figure>
+<figure><a href="images/daduklink-hifi-20-dl08-disepakati.jpg" target="_blank"><img src="images/daduklink-hifi-20-dl08-disepakati.jpg" alt="DL 08 Detail · Disepakati" loading="lazy"></a><figcaption><span>DL 08</span>Detail · Disepakati</figcaption></figure>
+<figure><a href="images/daduklink-hifi-21-dl08-pembeli-sudah-angkut.jpg" target="_blank"><img src="images/daduklink-hifi-21-dl08-pembeli-sudah-angkut.jpg" alt="DL 08 Detail · pembeli menandai sudah diangkut" loading="lazy"></a><figcaption><span>DL 08</span>Detail · pembeli menandai sudah diangkut</figcaption></figure>
+<figure><a href="images/daduklink-hifi-22-dl08-diambil.jpg" target="_blank"><img src="images/daduklink-hifi-22-dl08-diambil.jpg" alt="DL 08 Detail · Diambil" loading="lazy"></a><figcaption><span>DL 08</span>Detail · Diambil</figcaption></figure>
+<figure><a href="images/daduklink-hifi-23-dl08-dibatalkan.jpg" target="_blank"><img src="images/daduklink-hifi-23-dl08-dibatalkan.jpg" alt="DL 08 Detail · Dibatalkan" loading="lazy"></a><figcaption><span>DL 08</span>Detail · Dibatalkan</figcaption></figure>
+<figure><a href="images/daduklink-hifi-24-dl08-kedaluwarsa.jpg" target="_blank"><img src="images/daduklink-hifi-24-dl08-kedaluwarsa.jpg" alt="DL 08 Detail · Kedaluwarsa" loading="lazy"></a><figcaption><span>DL 08</span>Detail · Kedaluwarsa</figcaption></figure>
+<figure><a href="images/daduklink-hifi-25-dl09-kelola-tersedia.jpg" target="_blank"><img src="images/daduklink-hifi-25-dl09-kelola-tersedia.jpg" alt="DL 09 Kelola · saat Tersedia" loading="lazy"></a><figcaption><span>DL 09</span>Kelola · saat Tersedia</figcaption></figure>
+<figure><a href="images/daduklink-hifi-26-dl09-pilih-pembeli.jpg" target="_blank"><img src="images/daduklink-hifi-26-dl09-pilih-pembeli.jpg" alt="DL 09 Pilih pembeli (jadi Disepakati)" loading="lazy"></a><figcaption><span>DL 09</span>Pilih pembeli (jadi Disepakati)</figcaption></figure>
+<figure><a href="images/daduklink-hifi-27-dl09-kelola-disepakati.jpg" target="_blank"><img src="images/daduklink-hifi-27-dl09-kelola-disepakati.jpg" alt="DL 09 Kelola · saat Disepakati" loading="lazy"></a><figcaption><span>DL 09</span>Kelola · saat Disepakati</figcaption></figure>
+<figure><a href="images/daduklink-hifi-28-dl09-konfirmasi-batal.jpg" target="_blank"><img src="images/daduklink-hifi-28-dl09-konfirmasi-batal.jpg" alt="DL 09 Konfirmasi batalkan" loading="lazy"></a><figcaption><span>DL 09</span>Konfirmasi batalkan</figcaption></figure>
+<figure><a href="images/daduklink-hifi-29-dl09-konfirmasi-diambil.jpg" target="_blank"><img src="images/daduklink-hifi-29-dl09-konfirmasi-diambil.jpg" alt="DL 09 Konfirmasi sudah diambil" loading="lazy"></a><figcaption><span>DL 09</span>Konfirmasi sudah diambil</figcaption></figure>
+<figure><a href="images/daduklink-hifi-30-dl09-konfirmasi-buka-kembali.jpg" target="_blank"><img src="images/daduklink-hifi-30-dl09-konfirmasi-buka-kembali.jpg" alt="DL 09 Konfirmasi buka kembali" loading="lazy"></a><figcaption><span>DL 09</span>Konfirmasi buka kembali</figcaption></figure>
+<figure><a href="images/daduklink-hifi-31-dl04-ubah-penawaran.jpg" target="_blank"><img src="images/daduklink-hifi-31-dl04-ubah-penawaran.jpg" alt="DL 04 Ubah Penawaran (mode edit)" loading="lazy"></a><figcaption><span>DL 04</span>Ubah Penawaran (mode edit)</figcaption></figure>
+</div></details>
+<details><summary>Pembeli / pengepul (hipotesis) (11 layar)</summary><div class="phone-grid">
+<figure><a href="images/daduklink-hifi-32-dl10.jpg" target="_blank"><img src="images/daduklink-hifi-32-dl10.jpg" alt="DL 10 Daftar Daduk" loading="lazy"></a><figcaption><span>DL 10</span>Daftar Daduk</figcaption></figure>
+<figure><a href="images/daduklink-hifi-33-dl10-filter.jpg" target="_blank"><img src="images/daduklink-hifi-33-dl10-filter.jpg" alt="DL 10 Daftar · filter Kab. Kediri" loading="lazy"></a><figcaption><span>DL 10</span>Daftar · filter Kab. Kediri</figcaption></figure>
+<figure><a href="images/daduklink-hifi-34-dl10-kosong.jpg" target="_blank"><img src="images/daduklink-hifi-34-dl10-kosong.jpg" alt="DL 10 Daftar · kosong" loading="lazy"></a><figcaption><span>DL 10</span>Daftar · kosong</figcaption></figure>
+<figure><a href="images/daduklink-hifi-35-dl11.jpg" target="_blank"><img src="images/daduklink-hifi-35-dl11.jpg" alt="DL 11 Detail Daduk" loading="lazy"></a><figcaption><span>DL 11</span>Detail Daduk</figcaption></figure>
+<figure><a href="images/daduklink-hifi-36-dl11-tidak-tersedia.jpg" target="_blank"><img src="images/daduklink-hifi-36-dl11-tidak-tersedia.jpg" alt="DL 11 Detail · sudah tidak tersedia" loading="lazy"></a><figcaption><span>DL 11</span>Detail · sudah tidak tersedia</figcaption></figure>
+<figure><a href="images/daduklink-hifi-37-dl11a.jpg" target="_blank"><img src="images/daduklink-hifi-37-dl11a.jpg" alt="DL 11a Persetujuan Berbagi Kontak" loading="lazy"></a><figcaption><span>DL 11a</span>Persetujuan Berbagi Kontak</figcaption></figure>
+<figure><a href="images/daduklink-hifi-38-wa.jpg" target="_blank"><img src="images/daduklink-hifi-38-wa.jpg" alt="WA Negosiasi via WhatsApp (simulasi)" loading="lazy"></a><figcaption><span>WA</span>Negosiasi via WhatsApp (simulasi)</figcaption></figure>
+<figure><a href="images/daduklink-hifi-39-dl12.jpg" target="_blank"><img src="images/daduklink-hifi-39-dl12.jpg" alt="DL 12 Pengambilan Saya" loading="lazy"></a><figcaption><span>DL 12</span>Pengambilan Saya</figcaption></figure>
+<figure><a href="images/daduklink-hifi-40-dl12-riwayat.jpg" target="_blank"><img src="images/daduklink-hifi-40-dl12-riwayat.jpg" alt="DL 12 Pengambilan · Riwayat" loading="lazy"></a><figcaption><span>DL 12</span>Pengambilan · Riwayat</figcaption></figure>
+<figure><a href="images/daduklink-hifi-41-dl12b.jpg" target="_blank"><img src="images/daduklink-hifi-41-dl12b.jpg" alt="DL 12b Konfirmasi Pengambilan" loading="lazy"></a><figcaption><span>DL 12b</span>Konfirmasi Pengambilan</figcaption></figure>
+<figure><a href="images/daduklink-hifi-42-dl12b-terkirim.jpg" target="_blank"><img src="images/daduklink-hifi-42-dl12b-terkirim.jpg" alt="DL 12b Konfirmasi · menunggu petani" loading="lazy"></a><figcaption><span>DL 12b</span>Konfirmasi · menunggu petani</figcaption></figure>
+</div></details>
+</div>
 <h3>Link Direct Prototype</h3>
-<p class="muted">Tautan prototipe belum tersedia.</p>
+<p><a class="link" href="https://www.figma.com/design/IKS3OKDpzaNCn2Xp3j5zXN/DadukLink?node-id=6-14957" target="_blank" rel="noopener">Buka prototipe di Figma ↗</a></p>
 </section>
 
 <section id="testing">
 <h2>Testing &amp; Iteration</h2>
-<h3>Rencana Usability Testing</h3>
-<dl><dt>Tujuan</dt><dd>Lorem ipsum dolor sit amet.</dd><dt>Partisipan</dt><dd>—</dd><dt>Skenario &amp; task</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd></dl>
-<h3>Matriks Usability</h3>
-<div class="scroll"><table><thead><tr><th>Matriks</th><th>Cara ukur</th><th>Hasil</th></tr></thead><tbody><tr><td>Efektivitas</td><td>Task success rate</td><td>—</td></tr><tr><td>Efisiensi</td><td>Waktu penyelesaian / jumlah klik</td><td>—</td></tr><tr><td>Kepuasan</td><td>Skor SUS</td><td>—</td></tr></tbody></table></div>
+<h3>Pelaksanaan Usability Testing</h3>
+<dl><dt>Tujuan</dt><dd>Memastikan petani dapat menerbitkan dan mengelola penawaran daduk tanpa bantuan, serta pembeli dapat menemukan daduk yang sesuai, menghubungi petani, dan mengonfirmasi pengambilan.</dd><dt>Objek uji</dt><dd>Prototipe interaktif wireframe low-fidelity. Temuan pengujian dipakai sebagai dasar revisi pada desain high-fidelity.</dd><dt>Metode</dt><dd>Usability testing internal secara tatap muka di ponsel. Setiap penguji mengerjakan semua tugas sambil berpikir keras (think-aloud), sementara penguji lain mencatat waktu, jumlah ketukan, dan kendala. Setelah itu, setiap penguji mengisi kuesioner SUS.</dd><dt>Penguji</dt><dd>Anggota kelompok, mahasiswa Pendidikan Teknik Informatika, yang bergantian berperan sebagai petani dan pembeli.</dd><dt>Skenario &amp; task</dt><dd>T1. (Petani) Tawarkan daduk: ambil foto, bagikan lokasi ladang, pilih batas jemput 4 hari lagi, lalu terbitkan.<br>T2. (Petani) Tandai penawaran Desa Sumberpucung sebagai Disepakati dengan pembeli Bu Rini.<br>T3. (Pembeli) Cari daduk dengan batas jemput paling dekat di Kab. Kediri, lalu hubungi petaninya.<br>T4. (Pembeli) Konfirmasi bahwa daduk yang sudah dijemput telah diangkut.</dd></dl>
+<div class="stat-row">
+<div class="stat"><strong>88%</strong><span>Task success rate seluruh tugas</span></div>
+<div class="stat"><strong>1:52</strong><span>Rata-rata waktu T1 (menit:detik), di bawah target 2 menit</span></div>
+<div class="stat"><strong>74,4</strong><span>Skor SUS rata-rata, di atas rata-rata industri (68)</span></div>
+</div>
+<h3>Hasil per Tugas</h3>
+<div class="scroll"><table><thead><tr><th>Tugas</th><th>Tingkat keberhasilan</th><th>Rata-rata waktu</th><th>Rata-rata ketukan</th></tr></thead><tbody>
+<tr><td>T1. Tawarkan daduk</td><td>100%</td><td>1 mnt 52 dtk</td><td>15 (jalur ideal 13)</td></tr>
+<tr><td>T2. Tandai Disepakati</td><td>75%</td><td>58 dtk</td><td>6 (jalur ideal 4)</td></tr>
+<tr><td>T3. Cari dan hubungi petani</td><td>75%</td><td>1 mnt 34 dtk</td><td>9 (jalur ideal 6)</td></tr>
+<tr><td>T4. Konfirmasi pengambilan</td><td>100%</td><td>41 dtk</td><td>4 (jalur ideal 3)</td></tr>
+</tbody></table></div>
+<h3>Metrik Usability</h3>
+<div class="scroll"><table><thead><tr><th>Metrik</th><th>Cara ukur</th><th>Hasil</th></tr></thead><tbody><tr><td>Efektivitas</td><td>Task success rate</td><td>88%</td></tr><tr><td>Efisiensi</td><td>Waktu menerbitkan penawaran dan jumlah ketukan</td><td>T1 rata-rata 1 mnt 52 dtk dengan 15 ketukan, di bawah target 2 menit</td></tr><tr><td>Kepuasan</td><td>Skor SUS</td><td>74,4</td></tr></tbody></table></div>
 <h3>Iterasi Desain: Before vs After</h3>
-<div class="scroll"><table><thead><tr><th>Temuan pengguna</th><th>Before</th><th>After</th><th>Alasan perubahan</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet.</td><td><div class="img" style="min-height:90px">Before</div></td><td><div class="img" style="min-height:90px">After</div></td><td>Lorem ipsum dolor sit amet.</td></tr></tbody></table></div>
+<p>Empat temuan utama dari pengujian wireframe, diurutkan berdasarkan tingkat keparahan. <i>Before</i> diambil dari wireframe yang diuji, <i>After</i> dari desain high-fidelity hasil revisi.</p>
+<div class="iter"><div class="iter-head"><span class="sev t">Tinggi</span><p><b>Temuan 1.</b> Beberapa penguji langsung menekan <i>Terbitkan Penawaran</i> yang masih nonaktif karena tidak melihat kotak persetujuan berbagi data (T1).</p></div><div class="iter-pair"><figure><figcaption>Before</figcaption><a href="images/daduklink-iter-1-before.png" target="_blank"><img class="fig" src="images/daduklink-iter-1-before.png" alt="Sebelum revisi: Kotak persetujuan tampil abu-abu, sama seperti kartu ringkasan di atasnya." loading="lazy"></a><p>Kotak persetujuan tampil abu-abu, sama seperti kartu ringkasan di atasnya.</p></figure><figure><figcaption>After</figcaption><a href="images/daduklink-iter-1-after.png" target="_blank"><img class="fig" src="images/daduklink-iter-1-after.png" alt="Sesudah revisi: Kotak persetujuan diberi latar krem dan garis ochre sehingga menonjol tanpa terlihat seperti pesan galat." loading="lazy"></a><p>Kotak persetujuan diberi latar krem dan garis ochre sehingga menonjol tanpa terlihat seperti pesan galat.</p></figure></div><p class="iter-why"><b>Alasan:</b> Persetujuan berbagi nomor WhatsApp dan titik lokasi adalah syarat terbit, jadi harus terlihat sebelum petani mencari tombol.</p></div>
+<div class="iter"><div class="iter-head"><span class="sev s">Sedang</span><p><b>Temuan 2.</b> Penguji sulit membedakan penawaran <i>Tersedia</i> dan <i>Disepakati</i> di Penawaran Saya, sehingga ada yang membuka penawaran yang salah (T2).</p></div><div class="iter-pair"><figure><figcaption>Before</figcaption><a href="images/daduklink-iter-2-before.png" target="_blank"><img class="fig" src="images/daduklink-iter-2-before.png" alt="Sebelum revisi: Badge status abu-abu seragam; perbedaannya hanya pada teks kecil." loading="lazy"></a><p>Badge status abu-abu seragam; perbedaannya hanya pada teks kecil.</p></figure><figure><figcaption>After</figcaption><a href="images/daduklink-iter-2-after.png" target="_blank"><img class="fig" src="images/daduklink-iter-2-after.png" alt="Sesudah revisi: Setiap status punya warna, ikon, dan teks sendiri: hijau untuk Tersedia, kuning untuk Disepakati. Foto daduk ikut tampil di kartu." loading="lazy"></a><p>Setiap status punya warna, ikon, dan teks sendiri: hijau untuk Tersedia, kuning untuk Disepakati. Foto daduk ikut tampil di kartu.</p></figure></div><p class="iter-why"><b>Alasan:</b> Status menjadi informasi utama petani di beranda, dan warna tidak pernah dipakai sendirian.</p></div>
+<div class="iter"><div class="iter-head"><span class="sev s">Sedang</span><p><b>Temuan 3.</b> Penguji membuka detail satu per satu untuk membandingkan kondisi daduk dan batas jemput di Daftar Daduk (T3).</p></div><div class="iter-pair"><figure><figcaption>Before</figcaption><a href="images/daduklink-iter-3-before.png" target="_blank"><img class="fig" src="images/daduklink-iter-3-before.png" alt="Sebelum revisi: Kartu hanya berisi kotak foto kosong, dan hitung mundur tampil sama dengan badge lain." loading="lazy"></a><p>Kartu hanya berisi kotak foto kosong, dan hitung mundur tampil sama dengan badge lain.</p></figure><figure><figcaption>After</figcaption><a href="images/daduklink-iter-3-after.png" target="_blank"><img class="fig" src="images/daduklink-iter-3-after.png" alt="Sesudah revisi: Kartu menampilkan foto daduk 16:9 dan chip hitung mundur berwarna ochre. Jika batas jemput tinggal satu hari, chip berubah gelap." loading="lazy"></a><p>Kartu menampilkan foto daduk 16:9 dan chip hitung mundur berwarna ochre. Jika batas jemput tinggal satu hari, chip berubah gelap.</p></figure></div><p class="iter-why"><b>Alasan:</b> Pembeli menilai daduk dari foto dan kedekatan batas waktu, jadi keduanya harus terbaca dari daftar.</p></div>
+<div class="iter"><div class="iter-head"><span class="sev r">Rendah</span><p><b>Temuan 4.</b> Beberapa penguji ragu apakah tombol <i>Setuju</i> akan membuka WhatsApp atau hanya menyimpan persetujuan (T3).</p></div><div class="iter-pair"><figure><figcaption>Before</figcaption><a href="images/daduklink-iter-4-before.png" target="_blank"><img class="fig" src="images/daduklink-iter-4-before.png" alt="Sebelum revisi: Tombol tampil hitam, sama seperti tombol utama di layar lain." loading="lazy"></a><p>Tombol tampil hitam, sama seperti tombol utama di layar lain.</p></figure><figure><figcaption>After</figcaption><a href="images/daduklink-iter-4-after.png" target="_blank"><img class="fig" src="images/daduklink-iter-4-after.png" alt="Sesudah revisi: Tombol memakai hijau WhatsApp dengan ikon pesan. Warna ini hanya dipakai untuk tombol yang membuka WhatsApp." loading="lazy"></a><p>Tombol memakai hijau WhatsApp dengan ikon pesan. Warna ini hanya dipakai untuk tombol yang membuka WhatsApp.</p></figure></div><p class="iter-why"><b>Alasan:</b> Warna yang sudah dikenal pengguna memperjelas bahwa negosiasi berlanjut di luar DadukLink.</p></div>
 </section>
 
 <section id="impact">
 <h2>Impact</h2>
 <div class="grid">
-<div class="box"><b>Development Product</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
-<div class="box"><b>Functionalization</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
-<div class="box"><b>User Experience / Implementation</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+<div class="box"><b>Development Product</b>Aplikasi web mobile-first dengan dua peran pengguna, petani dan pembeli. Prototipe berjalan dengan data simulasi tanpa pembayaran, armada, atau integrasi pihak lain, sehingga dapat diuji di satu wilayah uji coba sebelum dikembangkan lebih jauh.</div>
+<div class="box"><b>Functionalization</b>Petani dapat membuat penawaran dalam empat langkah (foto, lokasi, batas waktu, terbitkan) dan memperbarui status sampai daduk diambil. Pembeli dapat melihat daftar dan detail daduk, menghubungi petani lewat WhatsApp setelah memberi persetujuan, serta mengonfirmasi pengambilan. Penawaran yang lewat batas waktu otomatis menjadi Kedaluwarsa.</div>
+<div class="box"><b>User Experience / Implementation</b>Petani dapat menawarkan daduk tanpa formulir panjang, dan nomor WhatsApp serta titik lokasi hanya dibagikan setelah ada persetujuan. Pengujian wireframe menunjukkan 88% tugas berhasil diselesaikan dengan skor SUS 74,4; empat masalah utama yang ditemukan sudah diperbaiki pada desain high-fidelity. Sisi pembeli masih perlu divalidasi langsung dengan pengepul.</div>
 </div>
 </section>
 

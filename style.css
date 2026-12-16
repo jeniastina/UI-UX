@@ -521,6 +521,39 @@ a {
   transform: translateY(-4px);
 }
 
+/* Gambar DadukLink pada kartu Industri */
+.industry-visual .phone {
+  position: absolute;
+  width: 30%;
+  aspect-ratio: 390 / 844;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+  transition: transform 0.45s ease;
+}
+
+.industry-visual .phone-back {
+  left: 20%;
+  top: 92px;
+  opacity: 0.9;
+}
+
+.industry-visual .phone-front {
+  right: 18%;
+  top: 56px;
+  z-index: 2;
+}
+
+.project-card:hover .industry-visual .phone-front {
+  transform: translateY(-8px);
+}
+
+.project-card:hover .industry-visual .phone-back {
+  transform: translateY(-4px);
+}
+
 @media (max-width: 900px) {
   .project-grid,
   .team-grid,

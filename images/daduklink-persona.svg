@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustrasi persona petani tebu">
+  <rect width="400" height="300" fill="#F7F5F0"/>
+  <circle cx="335" cy="58" r="40" fill="#FBF0DA"/>
+  <!-- field: rows of dry cane leaves -->
+  <rect x="0" y="232" width="400" height="68" fill="#EFEBE3"/>
+  <g stroke="#C88A2B" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M20 262 L60 248"/><path d="M40 270 L86 256"/><path d="M300 262 L344 250"/><path d="M322 274 L370 260"/>
+    <path d="M70 284 L112 270"/><path d="M290 286 L330 274"/>
+  </g>
+  <!-- sugarcane stalks left -->
+  <g stroke="#2D5A27" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M44 232 L44 120"/><path d="M66 232 L66 104"/>
+  </g>
+  <g stroke="#2D5A27" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M44 150 Q22 136 14 112"/><path d="M44 130 Q62 108 84 100"/>
+    <path d="M66 128 Q88 112 104 94"/><path d="M66 160 Q44 150 30 128"/>
+  </g>
+  <!-- body -->
+  <path d="M132 232 C132 176 162 154 200 154 C238 154 268 176 268 232 Z" fill="#2D5A27"/>
+  <path d="M186 156 L200 180 L214 156 Z" fill="#E7EFE3"/>
+  <!-- neck + head -->
+  <rect x="190" y="130" width="20" height="28" rx="8" fill="#B9825F"/>
+  <circle cx="200" cy="108" r="32" fill="#B9825F"/>
+  <!-- caping hat -->
+  <path d="M138 92 L200 52 L262 92 Z" fill="#C88A2B"/>
+  <path d="M138 92 L262 92" stroke="#7A4E0E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 52 L178 92 M200 52 L222 92" stroke="#7A4E0E" stroke-width="2" opacity=".45"/>
+  <!-- face -->
+  <circle cx="188" cy="110" r="3.4" fill="#1C241B"/>
+  <circle cx="212" cy="110" r="3.4" fill="#1C241B"/>
+  <path d="M186 102 L194 101 M206 101 L214 102" stroke="#1C241B" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M190 124 Q200 130 210 124" stroke="#1C241B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- phone in hand -->
+  <rect x="226" y="186" width="30" height="50" rx="6" fill="#1C241B"/>
+  <rect x="230" y="192" width="22" height="34" rx="3" fill="#E6F4EA"/>
+  <circle cx="241" cy="209" r="7" fill="#1F8E49"/>
+  <!-- floating card: photo + pin + WA -->
+  <g transform="translate(286 112)">
+    <rect width="92" height="78" rx="10" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="2"/>
+    <rect x="10" y="10" width="72" height="30" rx="6" fill="#FBF0DA"/>
+    <g stroke="#C88A2B" stroke-width="2" stroke-linecap="round"><path d="M16 32 L34 22"/><path d="M30 34 L52 22"/><path d="M48 34 L74 20"/></g>
+    <path d="M22 50 C22 44 32 44 32 50 C32 56 27 62 27 62 C27 62 22 56 22 50 Z" fill="#2D5A27"/>
+    <rect x="38" y="48" width="40" height="6" rx="3" fill="#525C50"/>
+    <rect x="38" y="58" width="28" height="6" rx="3" fill="#C9C2B3"/>
+  </g>
+</svg>
