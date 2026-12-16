@@ -1,27 +1,150 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Industri — Kelompok 01</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DadukLink — Portofolio UI/UX Industri | Kelompok 01</title>
+<meta name="description" content="Portofolio studi kasus UI/UX DadukLink oleh Kelompok 01.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#fff;--surface:#fafafa;--ink:#000;--mute:#666;--line:#eaeaea;--accent:#0070f3;--accent-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--surface:#0a0a0a;--ink:#ededed;--mute:#a1a1a1;--line:#2e2e2e;--accent:#52a8ff;--accent-ink:#000}}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Geist,system-ui,-apple-system,'Segoe UI',sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;padding:12px 20px}
+header b{font-weight:700;font-size:15px;margin-right:auto}
+header a{font-weight:500;font-size:14px;color:var(--mute);text-decoration:none}
+header a:hover,header a:focus-visible{color:var(--accent);text-decoration:underline}
+main{max-width:760px;margin:0 auto;padding:0 20px 80px}
+h1,h2,h3{line-height:1.15}
+h1{font-size:clamp(2.2rem,7vw,3.6rem);margin:14px 0 12px;font-weight:700;letter-spacing:-.045em;line-height:1.05}
+h2{font-size:1.9rem;margin:0 0 6px;font-weight:600;letter-spacing:-.03em}
+h3{font-size:1.1rem;margin:32px 0 6px;font-weight:600;letter-spacing:-.015em}
+section{padding:56px 0 8px;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+p{margin:0 0 14px;max-width:68ch}
+.lead{color:var(--mute);font-size:1.1rem}
+.eyebrow{color:var(--mute);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:60px 0 0}
+dl{display:grid;grid-template-columns:130px 1fr;gap:8px 16px;margin:12px 0}
+dt{font-weight:700;font-size:14px;color:var(--mute)}dd{margin:0}
+.scroll{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--surface);font-weight:500;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.box{background:var(--bg);box-shadow:0 0 0 1px var(--line);border-radius:6px;padding:14px 16px;font-size:15px}
+.box b{display:block;margin-bottom:4px}
+.img{border:2px dashed var(--line);border-radius:6px;min-height:140px;display:grid;place-items:center;color:var(--mute);font:14px Geist,system-ui,sans-serif;text-align:center;padding:12px;background:var(--surface)}
+.img.hero{min-height:300px;aspect-ratio:16/9}
+.img.diagram{min-height:200px}
+.img.mockup{min-height:230px}
+.sw{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.sw span{display:grid;place-items:center;width:92px;height:56px;border-radius:6px;border:1px dashed var(--line);font:12px Geist,system-ui,sans-serif;color:var(--mute);background:var(--surface)}
+.btn{display:inline-block;font:600 14px Geist,system-ui,sans-serif;padding:9px 18px;border-radius:6px;margin-right:8px}
+.b1{background:var(--ink);color:var(--bg)}.b2{border:1px solid var(--line);color:var(--ink)}
+a.link{color:var(--accent);font-weight:600}
+.muted{color:var(--mute)}
+footer{border-top:1px solid var(--line);max-width:720px;margin:0 auto;padding:22px 0 0;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--accent);text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:3px}dd{margin-bottom:8px}.eyebrow{margin-top:40px}header{gap:6px 13px}header b{width:100%;margin-right:0}.img.hero{min-height:160px}main{padding-left:16px;padding-right:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="detail-page">
-  <header class="header">
-    <a href="index.html" class="brand">
-      <span class="brand-mark">01</span>
-      <span>Kelompok 01</span>
-    </a>
-    <a class="back-link" href="index.html">← Back</a>
-  </header>
+<body>
+<header>
+<b>DadukLink</b>
+<a href="#overview">Overview</a><a href="#research">Research</a><a href="#solution">Solution</a><a href="#testing">Testing</a><a href="#impact">Impact</a>
+<a href="index.html" aria-label="Kembali ke website Kelompok 01">← Kelompok 01</a>
+</header>
+<main>
+<p class="eyebrow">Kelompok 01 · Industri</p>
+<h1>DadukLink</h1>
+<p class="lead">Portofolio perancangan UI/UX untuk proyek industri DadukLink.</p>
+<div class="img hero" role="img" aria-label="Area mockup produk DadukLink">Mockup produk</div>
 
-  <main class="detail-main">
-    <div class="eyebrow">01 / INDUSTRI</div><h1>Industri</h1><p class="detail-lead"></p>
-    <div class="detail-grid">
-      <div class="detail-panel large-panel"><span>PROBLEM</span><h2></h2><p></p></div>
-      <div class="detail-panel"><span>OPPORTUNITY</span><h2></h2><p></p></div>
-      <div class="detail-panel"><span>SOLUTION</span><h2></h2><p></p></div>
-    </div>
-  </main>
+<section id="overview">
+<h2>Project Overview &amp; Background</h2>
+<h3>Project Overview</h3>
+<p>DadukLink merupakan proyek UI/UX bidang industri dari Kelompok 01. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<dl><dt>Durasi</dt><dd>—</dd><dt>Tools utama</dt><dd>Figma</dd><dt>Tim &amp; peran</dt><dd>Kelompok 01</dd></dl>
+<div class="scroll"><table>
+<thead><tr><th>Nama</th><th>Peran</th><th>Tanggung jawab utama</th></tr></thead>
+<tbody>
+<tr><td>Jeni Astina Siringo</td><td>Research</td><td>Mencari masalah dan data</td></tr>
+<tr><td>Mohamad Afton Ilman Huda</td><td>UI/UX</td><td>Merancang user flow dan interface</td></tr>
+<tr><td>Mohammad Hafidz Suhaiby</td><td>Content</td><td>Menyusun konten dan konsep</td></tr>
+<tr><td>Muhammad Rafif Imtithal</td><td>Developer</td><td>Mengembangkan prototype</td></tr>
+</tbody></table></div>
+<h3>Background</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+</section>
+
+<section id="research">
+<h2>Research Phase</h2>
+<p class="lead">Empathize dan Define.</p>
+<h3>Preambul</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<h3>Research Goal</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+<h3>Research Statistics</h3>
+<dl><dt>Durasi riset</dt><dd>—</dd><dt>Jumlah partisipan</dt><dd>—</dd><dt>Profil partisipan</dt><dd>Lorem ipsum dolor sit amet.</dd></dl>
+<h3>Data Collection</h3>
+<div class="grid"><div class="box"><b>Metode primer</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div><div class="box"><b>Metode sekunder</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div></div>
+<h3>Data Analysis &amp; Synthesis</h3>
+<p><b>Thematic Analysis → Affinity Diagram.</b> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+<div class="img diagram">Affinity diagram</div>
+<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Tema / masalah</th><th>Severity</th><th>Frequency</th><th>Reach</th><th>Visibility</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Consectetur adipiscing elit</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<h3>User Persona</h3>
+<div class="grid"><div class="img">Ilustrasi persona</div><div class="box"><b>User Persona</b><p>Lorem ipsum dolor sit amet.</p><p><b>Goals</b>Lorem ipsum dolor sit amet.</p><p><b>Pain points</b>Lorem ipsum dolor sit amet.</p><p><b>Perilaku</b>Lorem ipsum dolor sit amet.</p></div></div>
+<h3>Output Define</h3>
+<dl><dt>POV</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>HMW</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd><dt>Research Questions</dt><dd>Lorem ipsum dolor sit amet.<br>Consectetur adipiscing elit.</dd></dl>
+</section>
+
+<section id="solution">
+<h2>Solution Phase</h2>
+<p class="lead">Ideate dan Prototyping.</p>
+<h3>Sketsa / Low-Fidelity Wireframe</h3>
+<div class="img mockup">Low-fidelity wireframe</div>
+<h3>Design System</h3>
+<p><b>Color</b></p>
+<div class="sw" aria-label="Palet warna belum tersedia"><span>Primary</span><span>Primary 2</span><span>Secondary</span><span>Secondary 2</span></div>
+<p><b>Typography</b> —</p>
+<p><b>Icon</b> —</p>
+<p><b>Button</b></p>
+<p><span class="btn b1">Primary Button</span><span class="btn b2">Secondary Button</span></p>
+<h3>Site Map</h3>
+<div class="img diagram">Site map</div>
+<h3>User Flow</h3>
+<div class="img diagram">User flow</div>
+<h3>High-Fidelity Design</h3>
+<div class="img mockup">High-fidelity design</div>
+<h3>Link Direct Prototype</h3>
+<p class="muted">Tautan prototipe belum tersedia.</p>
+</section>
+
+<section id="testing">
+<h2>Testing &amp; Iteration</h2>
+<h3>Rencana Usability Testing</h3>
+<dl><dt>Tujuan</dt><dd>Lorem ipsum dolor sit amet.</dd><dt>Partisipan</dt><dd>—</dd><dt>Skenario &amp; task</dt><dd>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</dd></dl>
+<h3>Matriks Usability</h3>
+<div class="scroll"><table><thead><tr><th>Matriks</th><th>Cara ukur</th><th>Hasil</th></tr></thead><tbody><tr><td>Efektivitas</td><td>Task success rate</td><td>—</td></tr><tr><td>Efisiensi</td><td>Waktu penyelesaian / jumlah klik</td><td>—</td></tr><tr><td>Kepuasan</td><td>Skor SUS</td><td>—</td></tr></tbody></table></div>
+<h3>Iterasi Desain: Before vs After</h3>
+<div class="scroll"><table><thead><tr><th>Temuan pengguna</th><th>Before</th><th>After</th><th>Alasan perubahan</th></tr></thead><tbody><tr><td>Lorem ipsum dolor sit amet.</td><td><div class="img" style="min-height:90px">Before</div></td><td><div class="img" style="min-height:90px">After</div></td><td>Lorem ipsum dolor sit amet.</td></tr></tbody></table></div>
+</section>
+
+<section id="impact">
+<h2>Impact</h2>
+<div class="grid">
+<div class="box"><b>Development Product</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+<div class="box"><b>Functionalization</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+<div class="box"><b>User Experience / Implementation</b>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+</div>
+</section>
+
+<footer><span>© 2026 Kelompok 01 · DadukLink</span><a href="index.html">Kembali ke website kelompok</a></footer>
+</main>
 </body>
 </html>
